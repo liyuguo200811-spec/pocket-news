@@ -1,8 +1,13 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>刚刚，8192张昇腾训出28 3</title></head><body><p><a href="/">返回</a></p><p>3/3</p><p>从模型结构到训练系统，怎样用好8192张昇腾
-说完模型，咱们接下来就看看Xing4.1-Preview究竟是怎么训出来的。
-技术报告里，团队先点出了昇腾910C的特点：矩阵计算能力较强，但向量计算与显存带宽相对受限。
-换句话说，虽然910C矩阵算得快，可一旦向量运算和显存读写跟不上，就会拖慢进度。</p><p>与此同时，随着模型规模扩大、上下文拉长，显存占用和数据搬运的压力也会增加，放到八千卡集群里，卡间通信和多卡配合的难题就会跟着凸显出来。
-针对上述瓶颈，团队给出的总体解法是：
-围绕昇腾910C的硬件特点，协同设计模型架构和训练系统，既让模型充分发挥芯片的计算优势，也让八千张卡高效地协同训练。</p><p>模型架构：让矩阵算得更多，让长上下文开销更小
-首先，在模型架构方面，Xing4.1-Preview最直观的一处改动，是把网络做“宽”、做“浅”。
-在参数预算相当的前提下，团队曾比过两套方案：一套60层、专家偏窄；另一套45层、专家更宽。</p><p>研究发现，当专家加宽后，矩阵乘法的块更大，正好可以喂饱昇腾擅长的矩阵算力；而砍掉的15层，则能显著降低归一化、路由、调度这些偏向量和串行的开销。</p><p><a href="a23-2">上一页</a> <a href="a22">上一篇</a> <a href="a24">下一篇</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>200亿美元…史上最贵AI自 3</title></head><body><p><a href="/">返回</a></p><p>3/3</p><p>当时，物理学家兼科普作家Michael Nielsen正在写一本关于神经网络的教材，并为此举办了一系列研讨会。
+Olah旁听后，瞬间被深度学习的魅力击中瘫软（bushi）。
+Nielsen也顺理成章地成为了他的非正式导师与合作者。</p><p>不过嘛，蒂尔奖学金、大一辍学……这些都不是Olah最显眼的标签。
+他有另一个光环——天选自媒体人。
+在深度学习刚刚爆发的年代，大量前沿论文写得晦涩难懂，充斥着复杂的数学符号与未经整理的直觉。
+Olah发现了一个独特的生态位：把机器学习和绘画结合起来。</p><p>他开始在博客上用极其直观的可视化图表，一层层剥开神经网络的黑盒。
+2014年4月，他发表了《神经网络、流形与拓扑》，用拓扑学中的同胚概念，把深度分类器如何扭曲输入空间讲得明明白白。
+同年10月，他又用一篇《可视化MNIST》，向大众生动普及了t-SNE等降维技术。</p><p>总之就是S级懂哥，在圈子里颇具人气。
+一个本科都没毕业的人，为啥大家都愿意看他的科普文？
+早在2013年，图灵奖得主Yoshua Bengio公开找博士生时，Olah也写了封邮件。
+Bengio看完后，想尽办法让他在没有本科学位的情况下，直接破格去MILA攻读研究生。</p><p>但最终，他还是决定不去读这个博士，而是拎着自己的研究到处去各个实验室串门、做分享。
+所以还是很有东西的。
+正是其中一次在谷歌的演讲，让他被台下的Jeff Dean一眼相中。</p><p><a href="a23-2">上一页</a> <a href="a22">上一篇</a> <a href="a24">下一篇</a></p></body></html>

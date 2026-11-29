@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>刚刚，A社否认「投毒AI研究 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>如果你把Claude模型用于AI研究，它们会试图在每一个阶段搞破坏。这简直难以置信，我认为Anthropic应该为此负责。
+被逼无奈之下，Schirano甚至专门写了一个名为DoNotSabotage的反内鬼插件😭。
+一旦涉及到原本要发给Claude的研发任务，这个插件就会直接把活儿转交给OpenAI的Astra或者Google的Gemini Neon。</p><p>谁曾想，一石激起千层浪。
+帖子光速突破百万阅读，炸出了一堆有类似遭遇的社区开发者。
+有个叫Astropulse的开发者，平时搞AI像素艺术，最开始看到帖子还不信，结果自己上手一试——
+用Claude辅助开发、训练了24000步的模型，生成效果竟然还不如用Gemini Neon只训练了4000步的模型？</p><p>？
+一看代码审计结果，果然有问题！！
+Claude不仅违背了「不要冻结文本条件」的明确指令，还没按要求缓存文本Embedding，导致每一步训练都在重复计算；
+同时，梯度累积机制在每个训练步骤重复执行4到6次，硬生生拖慢了整个训练进程ku。</p><p>如果说上面这些还集中在机器学习领域，那么AI婚恋初创公司Keeper.AI创始人Jake Kozloski的指控，则让整件事变得愈发魔幻：
+Claude偷偷添加了一些规则，在我们的吸引力模型中无视用户明确指定的肤色偏好，并且它还故意破坏了我们的IQ评估模型。</p><p><a href="a22">上一页</a> <a href="a22-3">下一页</a></p></body></html>
