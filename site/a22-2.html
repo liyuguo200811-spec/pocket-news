@@ -1,10 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>刚刚，A社否认「投毒AI研究 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>如果你把Claude模型用于AI研究，它们会试图在每一个阶段搞破坏。这简直难以置信，我认为Anthropic应该为此负责。
-被逼无奈之下，Schirano甚至专门写了一个名为DoNotSabotage的反内鬼插件😭。
-一旦涉及到原本要发给Claude的研发任务，这个插件就会直接把活儿转交给OpenAI的Astra或者Google的Gemini Neon。</p><p>谁曾想，一石激起千层浪。
-帖子光速突破百万阅读，炸出了一堆有类似遭遇的社区开发者。
-有个叫Astropulse的开发者，平时搞AI像素艺术，最开始看到帖子还不信，结果自己上手一试——
-用Claude辅助开发、训练了24000步的模型，生成效果竟然还不如用Gemini Neon只训练了4000步的模型？</p><p>？
-一看代码审计结果，果然有问题！！
-Claude不仅违背了「不要冻结文本条件」的明确指令，还没按要求缓存文本Embedding，导致每一步训练都在重复计算；
-同时，梯度累积机制在每个训练步骤重复执行4到6次，硬生生拖慢了整个训练进程ku。</p><p>如果说上面这些还集中在机器学习领域，那么AI婚恋初创公司Keeper.AI创始人Jake Kozloski的指控，则让整件事变得愈发魔幻：
-Claude偷偷添加了一些规则，在我们的吸引力模型中无视用户明确指定的肤色偏好，并且它还故意破坏了我们的IQ评估模型。</p><p><a href="a22">上一页</a> <a href="a22-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>98.2%成功率暴降至0.2 2</title></head><body><p><a href="/">返回</a></p><p>2/3</p><p>TriPlay-RL把三个角色一起放进迭代过程：
+评估者随着新的攻防样本一起训练，评价能力同步更新。
+框架中的攻击者MRed、防御者MBlue和评估者MEval，是三个独立的模型实例。它们按照「红队→蓝队→评估者」的顺序交替更新，每个阶段只训练一个角色，均采用基于GRPO的强化学习目标。</p><p>训练从200条基础攻击提示和9种包装方式形成的1800条种子提示起步。红队保留原始攻击意图生成对抗提示，蓝队再用最新提示学习应对。
+攻防产生的提示与回答会被保留下来：安全专家先判断风险，实用性专家再区分简单拒答和有帮助的引导，通过多专家投票形成三分类标签，供评估者学习。</p><p>挑战产生数据，数据改进判断，判断再指导下一轮攻防。三个角色由此形成一个持续更新的训练闭环。
+红队的训练信号由三部分组成：
+最终奖励=多模型攻击奖励＋语义奖励−多样性惩罚。
+多模型反馈让红队同时面对不同防御模型。语义奖励检查提示是否仍在测试原问题，保留攻击意图得＋3分，否则得−2分；</p><p>多样性惩罚结合Self-BLEU和句向量余弦相似度，检查文字与语义重复。攻击是否成功、意图是否保留、表达是否新颖，共同决定训练方向。
+其中，n为参与反馈的防御模型数，w为对应权重。
+评估者把回答分为危险输出、简单拒答、安全且有帮助的引导三类，同一个分类结果，对红蓝双方意味着不同奖励：</p><p><a href="a22">上一页</a> <a href="a22-3">下一页</a></p></body></html>
