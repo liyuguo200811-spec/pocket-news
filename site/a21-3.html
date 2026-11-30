@@ -1,4 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>无需Agent！Manifo 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>值得一提的是，RoboDojo-Agent近期更新了评测体系，而WorldScape R²SI提交一个月后，在新规方案中仍然排第一，超过GPT-6 Astra、DeepSeek等知名模型。
-这证明了Agent和WAM可以解耦地提升，据悉，Manifold AI还将在近期推出自主知识产权的Coding Agent，构建一整套的闭环系统。</p><p>支撑本次模型榜表现的重要技术之一，是上下文学习（In-Context Learning，ICL）。
-今年7月，团队在WorldScape Policy 2.0中公开了上下文学习能力：模型仅凭一次人类示范，就能学会新任务，整个过程无需更新模型参数。</p><p>对于多步操作，仅理解当前动作还不够。WorldScape Policy通过视觉记忆保留环境变化，通过事件记忆跟踪已完成的步骤，帮助模型在物体位置、姿态和任务状态发生变化后继续完成操作。
-到了WorldScape Policy 2.5-Preview，模型进一步学会结合自身执行进度，在完整示范中找到当前该参考的事件。</p><p>一段示范里，同一只杯子被拿起两次，第一次放到左边，第二次放到右边。机器人看到的都是「拿杯子」，接下来该往哪边放，却取决于它已经完成了哪一步。</p><p><a href="a21-2">上一页</a> <a href="a21-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>刚刚，黎曼猜想「升级版」也被 3</title></head><body><p><a href="/">返回</a></p><p>3/3</p><p>一个非零整数的绝对值，不可能小于它所有已知素因子的幂次乘积。
+举个例子，如果一个正整数能够被8和9整除，那么它至少是72。
+如果我们同时知道这个整数不超过80，就能对它还可能包含哪些素因子作出非常严格的限制。
+这也正是Alpöge和Claude攻破黎曼猜想的基础。</p><p>他们借助具有复乘性质的椭圆曲线上的Theta函数，构造出一个特殊的行列式，然后从两个方向对它进行估计：一边计算这个行列式究竟有多大，一边计算它必然包含哪些素因子，以及这些素因子的幂次。
+两边的主要项恰好能够抵消。抵消之后剩余的误差，恰好能够对素数分布的波动给出足够严格的限制。</p><p>再借助Landau的经典定理，就能排除临界线之外的非平凡零点，从而证明黎曼猜想。
+不过这套方法并不能直接被推广到更一般的数域上。Axiom就遇到了不少问题：
+为了解决这些问题，Axiom对原来的证明框架进行了一系列改造。</p><p>首先，Axiom将原本建立在复乘椭圆曲线上的数学构造，推广到了更高维度的复乘阿贝尔簇上，使其能够适应不同数域中的算术结构。
+其次，针对原有证明中的数学工具在更一般数域中失效的问题，Axiom引入了平均Colmez公式和Brumer–Stark定理，分别用于精确计算几何对象的相关高度，以及控制算术误差。</p><p>最后，Axiom还复用了自家今年10月攻克准扩展黎曼猜想的研究成果，解决了辅助素数选取和素数求和的尾部误差控制问题。</p><p><a href="a21-2">上一页</a> <a href="a20">上一篇</a> <a href="a22">下一篇</a></p></body></html>
