@@ -1,7 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>密码学突发大地震！Claud 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>先别慌，完全没有。 密码学家将Claude发现的这种算法称为“银河级算法”（Galactic Algorithm），意思是它在渐近趋势上快得惊人，但常数项大到像银河系一样，在现实尺寸下根本跑不动。
-外部密码学家专门用AI模型帮着优化并估算了一下算力成本：
-哪怕是对付参数最小的标准（ML-KEM-512和ML-DSA-44），就算给攻击者开满各种有利假设，21000次量子操作在这个算法面前都远远不够塞牙缝。</p><p>宇宙诞生至今的秒数也才258左右，所以暂时还不用担心。
-但这依然是一个改变风向的危险信号，它证明了结构格里的“代数捷径”真实存在。随着算法在未来被人类和AI进一步优化，结构格的长期信任度已经出现了一丝裂痕。
-当然，Claude并不是单纯来搞破坏的。</p><p>在剩下的三篇论文里，它转身就把没有任何特殊代数结构的非结构化格加固到了前所未有的理论高度。
-在试图寻找无结构格漏洞的过程中，Claude不仅没能攻破它，反而顺手把困扰密码学界多年的几个核心理论窟窿给补上了。
-格密码之所以被称为密码学皇冠上的明珠，是因为它具有一种神奇的特性，哪怕黑客只想破解一个随机生成的“平均难度”密码（如SIS或LWE），其难度也等价于解决整个高维空间里“最极端、最困难”的几何问题（如最短向量问题SVP）。</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>自动驾驶大模型的六个问题，小 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>把场景证据和驾驶理由联系起来，已有 VLA 工作做过。DriveFoundry 选择了一种更直接的检验方法：让两个场景看起来尽量相似，只改变足以影响决策的关键事实，再看车会不会跟着改变走法。 同样是施工护栏，摆在路边和侵入本车道，对提前变道的要求不同；</p><p>同样是前车静止，排队与故障占道，对等待和绕行的要求也不同。认对物体之后，模型仍然需要判断这个物体对当前动作究竟意味着什么。
+施工与临时停车的相似正负例展示了关键事实、因果链与动作的对应。
+改变场景因素后，分别检验某个动作的可行性和两个候选的相对价值发生了多大变化。</p><p>在两组各 200 段的专项测试中，加入因果链后，施工场景的决策 F1 从 68.5% 升至 89.0%，静止车辆场景从 57.0% 升至 82.5%。后一组的整段通过率也从 45.5% 升至 73.5%。这个结果把“理解了原因”落实到具体行为上：模型能否在该等的时候等，在该绕的时候足够早地开始绕。</p><p>候选轨迹生成和评分在行业里已有成熟的研究路线，Hydra-MDP 就用人类驾驶与规则教师提供的信号评估多种走法。DriveFoundry 值得关注的地方，是它把这一区分贯穿到了车上推理和车下纠错。报告的式（10）把一次决策的价值损失拆成两项：最优可行动作与候选集中最佳动作的差距，以及候选集中最佳动作与最终所选动作的差距。</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>
