@@ -1,3 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>自动驾驶大模型的六个问题，小 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>以 NVIDIA 的 Alpamayo-R1 为例，它采用视觉语言骨干和专门的动作 expert 生成轨迹。小米的 Xiaomi-Drive-o1 让感知、因果分析、动作规划、世界预测和价值评估五项任务共享同一套大模型骨干参数，联合训练。</p><p>各任务通过自己的查询、适配器和输出头处理不同输入输出。架构选择背后的实际问题是：训练时，因果分析等任务更新的，正是快速规划会用到的那套权重。那么在车上省去显式分析步骤以后，规划能保留多少收益？
-五项任务共用骨干参数，保留各自的任务接口。</p><p>θ 是共享权重。辅助任务梯度与快速路径损失梯度方向一致时，小步更新可局部降低快速路径损失。
-报告用一个固定推理路径的实验回答了这个问题。在 0.8B 模型上，保持快速路径和 token 用量相同，联合训练使 5 秒预测中六条候选轨迹的最小平均位移误差从 1.93 米降至 0.89 米，下降约 54%。</p><p>同组闭环仿真的近距离接触率也从 43.6% 降至 30.8%。共享权重由此有了可检验的工程意义：训练时教得更充分，收益可以留在车上原有的快速路径里。</p><p><a href="a26">上一页</a> <a href="a26-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>刚刚，「云计算一哥」首个开源 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>在Amazon Bedrock上，Ergo标准模式的输出速度就已经超过了400 Token/s；而在开启Turbo模式之后，速度还能再往上翻将近5倍。
+价格方面，Ergo标准模式下每百万Token的输入和输出价格分别为1美元和3美元，缓存输入更是只要0.03美元。</p><p>例如在亚马逊云科技内部的一项软件工程任务测试中，Ergo平均完成一个任务只需要14.3分钟，花费1.41美元；相较于Kimi K3.1 Pro，Ergo的任务完成速度快了约50%，成本还低了约10%。
+不仅如此，就连贝佐斯也亲自来给Ergo站台，LeCun也来捧场点赞了：
+目前，Ergo的模型权重已经可以在Hugging Face上下载，开发者可以通过SGLang、vLLM在自己的硬件上运行它，也可以根据自身业务需求对模型进行微调。</p><p>那么问题来了，为什么亚马逊会选择在这个时间点，开放一款万亿参数的前沿大模型？
+其实纵观这两天亚马逊云科技re:Invent大会的发布，会发现Ergo身上几个比较突出的特点，例如推理速度快、使用成本低、擅长执行Agent任务，几乎都能在亚马逊云科技其它发布的产品中找到技术上的呼应。</p><p>而这一系列发布，都与亚马逊云科技CEO Matt Garman在今天演讲中提到的一个趋势息息相关——
+AI Agent正在成为云计算的超级用户（Superusers）。</p><p><a href="a26">上一页</a> <a href="a26-3">下一页</a></p></body></html>

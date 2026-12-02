@@ -1,6 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>逐际动力提出机器人岗位价值的 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>公式的前半部分，是机器人在不同岗位上的工作时长乘以对应的岗位时薪，再将这些价值加起来；后半部分，则是为了保障机器人正常工作所消耗的人工时长乘以人力时薪。
-举个例子，一个机器人在仓库里工作了 8 个小时，创造了相当于 400 元的岗位劳动价值，但在这 8 个小时里，又需要一名时薪 100 元的工程师花费 5 个小时进行遥操作、调试和维护。</p><p>那么按照逐际动力的计算方式，这台机器人的 RNV 就是负 100 元。
-即便暂时不考虑机器人的采购成本、电费和折旧，仅从人力成本的角度来看，这台机器人的存在也没有带来经济上的收益。
-在逐际动力看来，让机器人产生商业价值的第一步，是「去掉遥控器」。</p><p>机器人需要具备足够的自主性，能够理解人类的指令，自主规划任务，与物理世界发生交互，并在遇到问题时尝试自行解决，而非每遇到一点超出预期的情况，就需要人类重新接管。
-这也是逐际动力研发 LimX COSA 大脑系统的出发点。</p><p>COSA 由智能体系统、技能模型和全身运控基础模型构成，分别承担认知决策、任务执行和身体控制等工作，试图打通机器人从理解任务到自主移动和操作的完整链路。
-在减少人工干预之外，逐际动力还提出了另一条提高机器人净值的路径：增加机器人的技能。</p><p>这涉及通用机器人与传统专用自动化设备之间的一个重要区别。</p><p><a href="a25">上一页</a> <a href="a25-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>阶跃 Step 5 登场，实 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>Token 效率被列为Step 5 最高优先级的优化目标之一。他认为，「最终完成任务快，才是真的快」，比起一味延长思维链刷高分数，让模型少一些「雷霆大思考」，才是改善实际使用体验的关键。而这背后不是只通过后训练实现，在底层架构上阶跃还做了一些「反直觉」探索（这部分在后面展开聊）。</p><p>说了这么多，实际使用体验究竟会发生多大的变化？带着这个问题，我们从 Coding 到 Working，对 Step 5 进行了一系列实测。
+对比 9 月份上线的 Step 5 Preview，Step 5 给我最直观的感受，干活更加利索了。</p><p>为了尽可能保证对比的公平性，我们在统一 Agent Harness、Prompt、工具权限及运行环境的条件下，对两代模型进行了多组 Three.js 编程测试，重点观察任务耗时、指令遵循程度以及最终交付质量。
+比如一张可以自由发牌、翻牌、拖动纸牌以及更换牌背的虚拟扑克牌桌，除了基础交互，还需要模拟纸牌的弯曲、回弹和阴影变化。</p><p>▲ Step 5
+▲ Step 5 Preview
+Step 5 Preview 花费了整整 71 分钟才完成任务，而 Step 5 仅用了 14 分 38 秒，耗时减少约 79%。从最终效果来看，新版模型的视觉风格也更加统一。</p><p>类似的效率提升，也出现在像素风格的 3D 场景生成中。</p><p><a href="a25">上一页</a> <a href="a25-3">下一页</a></p></body></html>

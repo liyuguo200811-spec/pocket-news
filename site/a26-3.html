@@ -1,3 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>自动驾驶大模型的六个问题，小 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>把场景证据和驾驶理由联系起来，已有 VLA 工作做过。DriveFoundry 选择了一种更直接的检验方法：让两个场景看起来尽量相似，只改变足以影响决策的关键事实，再看车会不会跟着改变走法。 同样是施工护栏，摆在路边和侵入本车道，对提前变道的要求不同；</p><p>同样是前车静止，排队与故障占道，对等待和绕行的要求也不同。认对物体之后，模型仍然需要判断这个物体对当前动作究竟意味着什么。
-施工与临时停车的相似正负例展示了关键事实、因果链与动作的对应。
-改变场景因素后，分别检验某个动作的可行性和两个候选的相对价值发生了多大变化。</p><p>在两组各 200 段的专项测试中，加入因果链后，施工场景的决策 F1 从 68.5% 升至 89.0%，静止车辆场景从 57.0% 升至 82.5%。后一组的整段通过率也从 45.5% 升至 73.5%。这个结果把“理解了原因”落实到具体行为上：模型能否在该等的时候等，在该绕的时候足够早地开始绕。</p><p>候选轨迹生成和评分在行业里已有成熟的研究路线，Hydra-MDP 就用人类驾驶与规则教师提供的信号评估多种走法。DriveFoundry 值得关注的地方，是它把这一区分贯穿到了车上推理和车下纠错。报告的式（10）把一次决策的价值损失拆成两项：最优可行动作与候选集中最佳动作的差距，以及候选集中最佳动作与最终所选动作的差距。</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>刚刚，「云计算一哥」首个开源 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>我们先来弄清楚，为啥Ergo能跑到2200 Token/s。
+Peter在现场的解释是这样的：
+造了一颗专门负责加速Token生成的芯片。
+我们知道大模型推理主要有两个阶段，一个是Prefill（预填充），另一个是Decode（解码）。</p><p>Prefill阶段主要负责处理用户输入的信息，为后续生成内容做好准备。这个阶段通常需要进行大量的并行计算，因此对芯片的算力要求比较高。
+到了Decode阶段，大模型开始逐个生成Token，频繁读取模型权重，此时内存带宽往往会成为制约推理速度的重要因素。</p><p>可即便是现在高端AI芯片使用的HBM（高带宽内存），数据传输速度也存在上限。
+于是亚马逊云科技就想，既然这两个阶段对芯片的要求有这么大的差异，能不能让不同的芯片各干各的活？
+这便是此次发布的Trainium3SR的设计思路。</p><p>亚马逊云科技在Trainium3的基础上，又增加了一颗基于SRAM（静态随机存取存储器）的专用AI芯片。
+Trainium3主要负责Prefill，新芯片则承担Decode阶段的工作，两者通过高速网络连接起来，并由同一套软件开发工具进行调度。</p><p>Ergo的Turbo模式，正是这套软硬件协同设计的成果。
+而且亚马逊云科技后续还会针对Trainium3SR优化其它模型，这就意味着未来能享受到这种推理速度的，也不单单只有Ergo。</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>
