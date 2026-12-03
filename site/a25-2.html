@@ -1,5 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>阶跃 Step 5 登场，实 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>Token 效率被列为Step 5 最高优先级的优化目标之一。他认为，「最终完成任务快，才是真的快」，比起一味延长思维链刷高分数，让模型少一些「雷霆大思考」，才是改善实际使用体验的关键。而这背后不是只通过后训练实现，在底层架构上阶跃还做了一些「反直觉」探索（这部分在后面展开聊）。</p><p>说了这么多，实际使用体验究竟会发生多大的变化？带着这个问题，我们从 Coding 到 Working，对 Step 5 进行了一系列实测。
-对比 9 月份上线的 Step 5 Preview，Step 5 给我最直观的感受，干活更加利索了。</p><p>为了尽可能保证对比的公平性，我们在统一 Agent Harness、Prompt、工具权限及运行环境的条件下，对两代模型进行了多组 Three.js 编程测试，重点观察任务耗时、指令遵循程度以及最终交付质量。
-比如一张可以自由发牌、翻牌、拖动纸牌以及更换牌背的虚拟扑克牌桌，除了基础交互，还需要模拟纸牌的弯曲、回弹和阴影变化。</p><p>▲ Step 5
-▲ Step 5 Preview
-Step 5 Preview 花费了整整 71 分钟才完成任务，而 Step 5 仅用了 14 分 38 秒，耗时减少约 79%。从最终效果来看，新版模型的视觉风格也更加统一。</p><p>类似的效率提升，也出现在像素风格的 3D 场景生成中。</p><p><a href="a25">上一页</a> <a href="a25-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>刚刚！微信完美适配 iPho 2</title></head><body><p><a href="/">返回</a></p><p>2/3</p><p>图｜微信安装包的 Info.plist 中，DTSDKName 显示为 iphoneos27.1
+苹果在开发者文档中，专门解释了不同 SDK 编译的应用在 iPhone Duo 上的显示差异：
+这也解释了新版微信的界面变化。</p><p>8.0.81 使用 iOS 27.1 SDK 编译后，聊天列表、朋友圈等页面可以进一步利用屏幕空间，外屏原本位于底部的四个功能标签也被移到了右侧。
+安装包中还有一个值得关注的细节：微信已经调用 iOS 27.1 新增的「保留区域」（Reserved Regions）接口。</p><p>iPhone Duo 的屏幕上，灵动岛、摄像头等位置会遮挡界面内容，内屏中间的铰链区域也需要特殊处理。
+微信会分别查询硬件遮挡区域和屏幕分隔区域的位置，再调整文字、按钮等元素的布局。页面背景可以继续延伸到屏幕边缘，交互控件则需要避开这些位置。</p><p>Liquid Glass 也有对应的代码实现。
+在微信安装包中，爱范儿发现了专门的玻璃标签栏组件，支持横向和纵向两种排列方式。初始化时，微信会调用苹果原生的 UIGlassEffect 和 UIGlassContainerEffect API，由系统负责渲染玻璃材质。</p><p>视频号也有单独的玻璃导航按钮组件，会将多个按钮放进玻璃容器，并根据系统侧栏的位置调整布局。</p><p><a href="a25">上一页</a> <a href="a25-3">下一页</a></p></body></html>

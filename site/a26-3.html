@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>刚刚，「云计算一哥」首个开源 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>我们先来弄清楚，为啥Ergo能跑到2200 Token/s。
-Peter在现场的解释是这样的：
-造了一颗专门负责加速Token生成的芯片。
-我们知道大模型推理主要有两个阶段，一个是Prefill（预填充），另一个是Decode（解码）。</p><p>Prefill阶段主要负责处理用户输入的信息，为后续生成内容做好准备。这个阶段通常需要进行大量的并行计算，因此对芯片的算力要求比较高。
-到了Decode阶段，大模型开始逐个生成Token，频繁读取模型权重，此时内存带宽往往会成为制约推理速度的重要因素。</p><p>可即便是现在高端AI芯片使用的HBM（高带宽内存），数据传输速度也存在上限。
-于是亚马逊云科技就想，既然这两个阶段对芯片的要求有这么大的差异，能不能让不同的芯片各干各的活？
-这便是此次发布的Trainium3SR的设计思路。</p><p>亚马逊云科技在Trainium3的基础上，又增加了一颗基于SRAM（静态随机存取存储器）的专用AI芯片。
-Trainium3主要负责Prefill，新芯片则承担Decode阶段的工作，两者通过高速网络连接起来，并由同一套软件开发工具进行调度。</p><p>Ergo的Turbo模式，正是这套软硬件协同设计的成果。
-而且亚马逊云科技后续还会针对Trainium3SR优化其它模型，这就意味着未来能享受到这种推理速度的，也不单单只有Ergo。</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>Claude又攻克数十年数学 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>它通过正交直和（orthogonal direct sum），将一系列有限维幂零算子块拼接在一起，并引入微小扰动（small perturbations）将这些算子块耦合起来。
+随后，通过在ℓ²空间中取极限，Claude成功构造出了这个反例算子T。</p><p>对这个T，从任意非零向量出发，把它经T反复变换得到的向量做线性组合并取极限，就能逼近ℓ²中的任意向量。
+因而，一个闭不变子空间只要包含非零向量，就必须包含上述全部结果，最终只能等于整个空间。
+更有意思的是，论文中明确提到，Claude在攻关时参考了OpenAI近期关于超不变子空间（hyperinvariant subspaces）的构造思路。</p><p>它敏锐地捕捉到了其中的关键，将原本用于超不变子空间的「投影分离机制」，改写成了适用于不变子空间的「微扰耦合机制」。
+一个AI模型，阅读并吸收了另一家AI实验室近期产出的数学构造，然后将其改造升级，一举攻克了更核心的数学猜想。</p><p>这种演进速度，本身就足够让人背脊发凉。
+当然，面对这样一个重磅结论，所有人最关心的问题只有一个：
+它的证明真的没有漏洞吗？
+过去，检验这种级别的数学证明，需要顶尖学者耗费数月甚至数年时间去逐行审阅。
+但这次，Anthropic直接把证明交给了Lean 4与Mathlib。</p><p>根据官方披露，全套证明已经在Lean 4中完成了彻底的形式化验证：</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>
