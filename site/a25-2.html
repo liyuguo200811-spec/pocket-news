@@ -1,6 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>刚刚！微信完美适配 iPho 2</title></head><body><p><a href="/">返回</a></p><p>2/3</p><p>图｜微信安装包的 Info.plist 中，DTSDKName 显示为 iphoneos27.1
-苹果在开发者文档中，专门解释了不同 SDK 编译的应用在 iPhone Duo 上的显示差异：
-这也解释了新版微信的界面变化。</p><p>8.0.81 使用 iOS 27.1 SDK 编译后，聊天列表、朋友圈等页面可以进一步利用屏幕空间，外屏原本位于底部的四个功能标签也被移到了右侧。
-安装包中还有一个值得关注的细节：微信已经调用 iOS 27.1 新增的「保留区域」（Reserved Regions）接口。</p><p>iPhone Duo 的屏幕上，灵动岛、摄像头等位置会遮挡界面内容，内屏中间的铰链区域也需要特殊处理。
-微信会分别查询硬件遮挡区域和屏幕分隔区域的位置，再调整文字、按钮等元素的布局。页面背景可以继续延伸到屏幕边缘，交互控件则需要避开这些位置。</p><p>Liquid Glass 也有对应的代码实现。
-在微信安装包中，爱范儿发现了专门的玻璃标签栏组件，支持横向和纵向两种排列方式。初始化时，微信会调用苹果原生的 UIGlassEffect 和 UIGlassContainerEffect API，由系统负责渲染玻璃材质。</p><p>视频号也有单独的玻璃导航按钮组件，会将多个按钮放进玻璃容器，并根据系统侧栏的位置调整布局。</p><p><a href="a25">上一页</a> <a href="a25-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>新王 MiniMax M4  2</title></head><body><p><a href="/">返回</a></p><p>2/3</p><p>黄色车体在街头甩尾留痕，按下起飞键瞬间，车底喷口喷出浓密白烟。粒子层次很稳，降落在摩天大楼楼顶也没出现常见的穿模问题。
+接着我们继续增加难度。
+纯代码程序化生成的未来巨城 GIGACITY，自带 HUD 第一人称驾驶舱等多种机位，打开瞬间真有种在玩独立赛博游戏的错觉；</p><p>准备穿越山谷的写实复古蒸汽列车，不仅支持车外运镜与内饰无缝切换，更让人惊喜的是，M4 连同步生成的音效都一并包办了，火车行进的机械节奏和环境音质感相当扎实，完全不是廉价的电子噪音。
+这种高质量的声音在我们测试的其他 demo 中也多有出现。</p><p>灵感参考博主 @scottstts 打造的中式云海宫阙，传统飞檐斗拱和层叠殿宇向来是纯代码建模的噩梦，M4 却靠参数化几何拼装还原出了古建韵味。
+还有夜空升腾的千盏孔明灯。
+拿孔明灯来说，灯笼纸透光渐变很细腻，输入心愿放飞专属灯笼的交互也很顺滑；</p><p>庞大建筑场景也稳住了高帧率，光影和建筑比例在线，没有出现很多模型常犯的贴图错乱。
+不过有一说一，实测下来 M4 也不是全无短板。在涉及人物构建的前端案例里，M4 的完成度还有待提升，尤其是脸部建模不是特别精细。
+五个风格迥异的大场景连着测下来，M4 对图形学、Shader 着色器和 InstancedMesh 批量渲染的掌握相当老道——这一特性，是我们过去不太经常能够在国产开源模型上见到的。</p><p>光好看还不够，还得看它懂不懂物理引擎和游戏性。</p><p><a href="a25">上一页</a> <a href="a25-3">下一页</a></p></body></html>
