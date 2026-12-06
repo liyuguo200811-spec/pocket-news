@@ -1,3 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>刚刚，OpenAI和Anth 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>OpenAI 和 Anthropic 也已经大幅提前了自身系统的安全升级计划，将原本计划在数年后完成的后量子密码学迁移，提前至 2027 年上半年，关键系统还将更早完成升级。
-至于为什么要让尚未发布的 AI 模型参与密码学研究，联合声明中解释称，提前测试模型的密码学能力，既可以了解新一代模型的能力边界，也可以尽早发现安全弱点，为防御者争取更多应对时间。</p><p>联合声明还援引了图灵奖得主、密码学家 Shafi Goldwasser 近期发表的观点，放缓正当的科学研究，并不能阻止潜在攻击者取得类似的研究成果。
-随着全球各地的 AI 实验室不断推动模型能力的提升，OpenAI 和 Anthropic 呼吁整个行业加快按照 NSA 的指导意见升级加密基础设施。</p><p>目前，OpenAI 和 Anthropic 已经限制了相关研究成果的访问权限，加强了对最先进 AI 模型的安全保护，并决定不公开具体研究方法及发现时间。同时，两家公司也在强化商业模型和内部模型的安全机制，防止它们被用于开发针对主流密码学体系的新型攻击方式。</p><p><a href="a22-2">上一页</a> <a href="a22-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>DeepSeek爆改成循环T 3</title></head><body><p><a href="/">返回</a></p><p>3/3</p><p>具体来说，编码器每循环一轮，都会重新加工历史信息，并更新全局KV。
+这样，后续Token在计算时，就能读取经过多轮迭代、不断完善的长距离信息。
+相比之下，如果把循环放在解码器里，每一轮读取的仍然是编码器预先生成的全局KV。</p><p>解码器虽然进行了多轮计算，但全局KV本身并没有随之更新。
+第二，训练时随机决定循环轮数，推理时只保留最后一轮的KV。
+这是整套方案压缩缓存的关键。
+研究团队没有把循环次数固定为8轮，而是在训练时为每条序列随机抽取循环轮数，平均约为8轮。</p><p>通过这种方式，模型需要适应不同循环深度下的计算结果，并学会在不同轮数下保持输出状态的一致性。
+随着循环次数增加，各轮之间的状态变化越来越小，最终逐渐趋近于一个稳定状态，也就是所谓的「不动点」。
+实验显示，到了第8轮，层间状态变化已经只有1.7%。</p><p>这意味着，多轮循环产生的KV状态已经高度接近。推理时，模型只需保留最后一轮的KV缓存，就能让其他轮次的计算共享这份缓存。
+原本需要为多轮循环分别保存的KV，现在只需要保存一份。
+在实验阶段，为了验证把循环放进编码器的有用性，研究团队还通过一系列实验，分别验证了循环位置、缓存策略和实际推理效率。</p><p>首先，循环放在编码器还是解码器，效果有什么区别？
+研究者让模型预测一段在1024个Token之后原样重复的文本，以此测试模型捕捉长距离信息的能力。</p><p><a href="a22-2">上一页</a> <a href="a21">上一篇</a> <a href="a23">下一篇</a></p></body></html>

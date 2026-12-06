@@ -1,5 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>刚刚，OpenAI和Anth 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>所谓后量子密码学（Post-Quantum Cryptography，简称 PQC），是一类旨在抵御量子计算机攻击的密码学技术，采用了不同于部分传统密码学算法的数学原理。
-原本需要数年逐步推进的技术迁移，如今因为 AI 在密码学研究上的突破而变得更加紧迫。</p><p>与此同时，Cloudflare CEO Matthew Prince 的一番言论，也引发了外界对现有加密体系安全性的广泛讨论。
-他此前在 X 上发文称，人们应该假设所有使用 RSA 或椭圆曲线密码学的系统都可能受到影响。</p><p>当有网友询问 RSA-2048 是否已被破解时，他甚至在一条随后删除的回复中表示，还有比这更糟糕的事情。
-RSA 和椭圆曲线密码学都是现代互联网安全体系的重要组成部分，广泛应用于网络通信、数字签名、身份认证及加密货币等领域。</p><p>如开头所述，当时，随着相关消息发酵，比特币及其他加密货币遭遇大规模抛售，投资者担忧 AI 的最新进展可能威胁加密货币赖以运行的密码学基础。
-在最新发布的联合声明中，OpenAI 和 Anthropic 表示，此次发现的数学弱点目前不会对公众构成直接威胁，也不影响后量子密码学标准，同时与 Anthropic 近期发表的格密码学研究论文无关。</p><p>博客 🔗https://www.anthropic.com/news/joint-statement-cryptography</p><p><a href="a22">上一页</a> <a href="a22-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>DeepSeek爆改成循环T 2</title></head><body><p><a href="/">返回</a></p><p>2/3</p><p>为了防止算到后面把最开始的输入词给“忘了”，每一轮都会通过一个门控机制把原始输入特征重新“混”进来，相当于每轮思考都低头看一眼原题。
+如此反复，模型就能在不增加参数量的前提下，在预测下一个Token之前进行多轮计算，获得更深的网络表达能力。</p><p>但问题也随之而来。在实际推理过程中，每一轮循环产生的中间状态都可能不同，对应的KV缓存自然也会发生变化。
+如果按照传统方案，把每一轮的KV都保存下来，那么循环8轮，就意味着要为不同轮次分别维护缓存。
+这会让KV缓存随着循环次数不断膨胀，最终抵消Loop Transformer在参数量上的优势。</p><p>为了解决这个问题，研究团队盯上了DeepSeek V4.1-Flash已经采用的一套设计：因果编码器–解码器架构（CED）。
+具体来说，模型不再让每一层都独立保存一份覆盖长上下文的全局KV，而是由编码器中的少数层负责生成全局KV，后续解码器层共享读取。</p><p>与此同时，每一层只需要保留一个用于关注最近128个Token的短滑动窗口缓存（SWA）。这样一来，原本需要在不同层之间重复保存的长上下文信息，就能够被共享使用。
+但问题是：跨层共享有了，跨轮共享怎么办？
+如果直接把Loop Transformer接进来，负责写入全局KV的层每循环一轮，仍然会产生一份新的KV缓存。</p><p>研究团队为此做了两个关键改动。
+第一，把循环放在编码器里，让负责写入全局KV的层也参与循环。</p><p><a href="a22">上一页</a> <a href="a22-3">下一页</a></p></body></html>

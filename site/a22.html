@@ -1,7 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>刚刚，OpenAI和Anth 1</title></head><body><p><a href="/">返回</a></p><p><b>刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点</b></p><p>爱范儿　12-06 07:42　共4页</p><p>2026-12-06 07:42
-刚刚过去的 48 小时，加密货币市场经历了近年来最惊心动魄的一场「大逃杀」。
-从周二收盘时的近 5.96 万美元，周六早间一度闪崩至 4 万美元，全网爆仓金额飙升至数十亿美元。
-加密货币大幅波动并不罕见，但这次的导火索却不太一样是来自 AI 实验室的一则传闻：最前沿的 AI 模型，可能已经找到了破解互联网底层加密技术的漏洞。</p><p>就在市场情绪濒临崩溃之际，刚刚，「死对头」OpenAI 与 Anthropic 罕见发布了关于密码学的联合声明。
-联合声明中提到，过去几个月，两家公司的研究人员在测试尚未发布的 AI 模型时，分别发现了部分用于保护互联网安全的密码学体系存在弱点。</p><p>这些弱点存在于相关密码学体系的底层数学原理中，并且一直存在，如今借助 AI 被研究人员发现。
-这份联合声明，也解释了过去几天的一系列密集流言和行动。
-当地时间 12 月 2 日，美国国家安全局（NSA）联合多家安全机构发布声明，指出 AI 近期取得的技术进展，使得政府和产业界有必要加快升级数字基础设施及网络安全能力。</p><p>随后，亚马逊、Anthropic、苹果、Cloudflare、谷歌、Meta、微软、OpenAI 和甲骨文九家科技巨头也发布联合声明，支持美国政府的指导意见，并承诺加快向后量子密码学迁移。</p><p><a href="a22-2">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>DeepSeek爆改成循环T 1</title></head><body><p><a href="/">返回</a></p><p><b>DeepSeek爆改成循环Transformer！4张GPU就能循环8轮</b></p><p>量子位　12-05 17:22　共3页</p><p>循环放进编码器，真的更有用吗？
+把DeepSeek V4.1-Flash爆改成最近大火的Loop Transformer，会发生什么？
+答案是：同样循环8轮，每个token的全局KV占用，只有此前的1/36.8！
+这一结果，就来自加州大学圣迭戈分校、清华大学和南京大学等机构的最新研究：
+研究中，团队在DeepSeek V4.1-Flash的架构上，把编码器里的18层圈成一个循环块，用同一组权重连续跑了8轮。</p><p>这样一来，不仅每个Token的全局KV缓存占用降到了传统方案的1/36.8，还让同一台机器的并发承载能力大幅提升。
+在4张GB200的实测上，传统的逐层逐轮缓存方案，连1个128K请求都放不下，直接爆显存；换用论文新方法后，却一口气装下了38个！</p><p>在另一组8K输入、1K输出的并发测试中，新方案的峰值吞吐也达到了传统基线的3.6倍。
+这是怎么做到的？
+总的来说，这篇论文的核心思路是把Loop Transformer的多轮循环计算，嫁接到DeepSeek V4.1-Flash的共享缓存架构（CED）里，并让不同轮次共用同一份历史缓存。</p><p>先看Loop Transformer，顾名思义，它的核心就是让Transformer的部分网络层循环工作。
+拿这项研究中的18层来说，第一轮计算结束后，模型会把得到的中间状态重新送回这18层的入口，再用同一套权重计算一遍。</p><p><a href="a22-2">下一页</a></p></body></html>
