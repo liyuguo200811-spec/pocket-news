@@ -1,8 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>DeepSeek爆改成循环T 2</title></head><body><p><a href="/">返回</a></p><p>2/3</p><p>为了防止算到后面把最开始的输入词给“忘了”，每一轮都会通过一个门控机制把原始输入特征重新“混”进来，相当于每轮思考都低头看一眼原题。
-如此反复，模型就能在不增加参数量的前提下，在预测下一个Token之前进行多轮计算，获得更深的网络表达能力。</p><p>但问题也随之而来。在实际推理过程中，每一轮循环产生的中间状态都可能不同，对应的KV缓存自然也会发生变化。
-如果按照传统方案，把每一轮的KV都保存下来，那么循环8轮，就意味着要为不同轮次分别维护缓存。
-这会让KV缓存随着循环次数不断膨胀，最终抵消Loop Transformer在参数量上的优势。</p><p>为了解决这个问题，研究团队盯上了DeepSeek V4.1-Flash已经采用的一套设计：因果编码器–解码器架构（CED）。
-具体来说，模型不再让每一层都独立保存一份覆盖长上下文的全局KV，而是由编码器中的少数层负责生成全局KV，后续解码器层共享读取。</p><p>与此同时，每一层只需要保留一个用于关注最近128个Token的短滑动窗口缓存（SWA）。这样一来，原本需要在不同层之间重复保存的长上下文信息，就能够被共享使用。
-但问题是：跨层共享有了，跨轮共享怎么办？
-如果直接把Loop Transformer接进来，负责写入全局KV的层每循环一轮，仍然会产生一份新的KV缓存。</p><p>研究团队为此做了两个关键改动。
-第一，把循环放在编码器里，让负责写入全局KV的层也参与循环。</p><p><a href="a21">上一页</a> <a href="a21-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>MSRA全新开源Agent框 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>与强化学习之父Sutton在《苦涩的教训》里「人工规则终将被通用方法超越」的判断相呼应，Freehand团队指出，当前的Agent框架几乎都在做加法：系统提示词越堆越长，专用工具越包越多，上下文满了就再套一层外部压缩逻辑。</p><p>简单来说，就是大家都在拼命往脚手架里塞各种人类先验。
+而为了摸清当下的Agent脚手架到底混杂了多少人工先验，研究团队通过源码审读与API抓包，审计了Codex CLI、Claude Code、Gemini CLI、DeepSeek Harness、OpenCode、Pi等主流框架。</p><p>结果发现，在模型甚至还没看到具体任务之前，各大框架通常就已经提前预设了三件事：
+研究认为，面对早期能力较弱的模型，这些保姆级预设确实能挡住死循环与低级失误。
+但对如今已经足够智能的前沿模型来说，面对具体的报错信息与测试反馈，这些写死的条条框框反而成了限制与束缚，每轮交互还要白白烧掉大笔静态Token。</p><p>于是，Freehand采取了极简设计：给模型一个Shell、一份它自己的记忆和一块仪表盘，其余交给模型决定。
+在Freehand面向模型的一侧，初始静态前缀被砍到了仅约0.35K Token，核心设计包含四个组件：
+1、约200词的客观描述性提示词
+系统提示词只客观说明循环如何运转、有哪些工具、如何修改记忆文件以及状态栏各项数字的含义，不规定具体工作流，运行途中也不插入额外提醒。</p><p><a href="a21">上一页</a> <a href="a21-3">下一页</a></p></body></html>

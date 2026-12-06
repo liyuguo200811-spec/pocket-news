@@ -1,11 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>DeepSeek爆改成循环T 3</title></head><body><p><a href="/">返回</a></p><p>3/3</p><p>具体来说，编码器每循环一轮，都会重新加工历史信息，并更新全局KV。
-这样，后续Token在计算时，就能读取经过多轮迭代、不断完善的长距离信息。
-相比之下，如果把循环放在解码器里，每一轮读取的仍然是编码器预先生成的全局KV。</p><p>解码器虽然进行了多轮计算，但全局KV本身并没有随之更新。
-第二，训练时随机决定循环轮数，推理时只保留最后一轮的KV。
-这是整套方案压缩缓存的关键。
-研究团队没有把循环次数固定为8轮，而是在训练时为每条序列随机抽取循环轮数，平均约为8轮。</p><p>通过这种方式，模型需要适应不同循环深度下的计算结果，并学会在不同轮数下保持输出状态的一致性。
-随着循环次数增加，各轮之间的状态变化越来越小，最终逐渐趋近于一个稳定状态，也就是所谓的「不动点」。
-实验显示，到了第8轮，层间状态变化已经只有1.7%。</p><p>这意味着，多轮循环产生的KV状态已经高度接近。推理时，模型只需保留最后一轮的KV缓存，就能让其他轮次的计算共享这份缓存。
-原本需要为多轮循环分别保存的KV，现在只需要保存一份。
-在实验阶段，为了验证把循环放进编码器的有用性，研究团队还通过一系列实验，分别验证了循环位置、缓存策略和实际推理效率。</p><p>首先，循环放在编码器还是解码器，效果有什么区别？
-研究者让模型预测一段在1024个Token之后原样重复的文本，以此测试模型捕捉长距离信息的能力。</p><p><a href="a21-2">上一页</a> <a href="a20">上一篇</a> <a href="a22">下一篇</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>MSRA全新开源Agent框 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>2、可自设超时的bash接口
+只暴露一个bash(command, timeout_s?)接口，由模型自行指定超时参数（默认120秒，可在1到86,400秒间选择）。遇到长耗时任务，模型可一次等完或转入后台；需要特定解析器或批处理脚本时，模型可直接现场编写。</p><p>3、模型完全自主编辑的原生记忆文件
+每轮结束后，Freehand把当前完整对话按原生API消息格式写入transcript.json。后续执行bash时，模型可以用脚本直接修改该文件以清理日志或压缩历史。遇到需要查看截图时，也可以直接把图片以原生image block塞入该文件，无需单独的视觉工具入口。</p><p>4、每轮单行的资源仪表盘（Meter）
+每轮末尾，框架追加一行状态数据：
+[harness] turn &lt;t&gt; | context &lt;c&gt; tokens | total in &lt;i&gt; (cached &lt;k&gt;) out &lt;o&gt; | $&lt;d&gt; | &lt;m&gt; min elapsed
+客观显示账单、轮次、上下文体积与耗时，供模型在长任务时参考并自行判断是否清理上下文。</p><p>而在面向用户交互这一侧，，Freehand则支持终端流式Markdown、打断、会话续接、按轮次撤回、供应商切换，并提供浏览器界面和桌面客户端。</p><p><a href="a21-2">上一页</a> <a href="a21-4">下一页</a></p></body></html>

@@ -1,9 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>DeepSeek爆改成循环T 1</title></head><body><p><a href="/">返回</a></p><p><b>DeepSeek爆改成循环Transformer！4张GPU就能循环8轮</b></p><p>量子位　12-05 17:22　共3页</p><p>循环放进编码器，真的更有用吗？
-把DeepSeek V4.1-Flash爆改成最近大火的Loop Transformer，会发生什么？
-答案是：同样循环8轮，每个token的全局KV占用，只有此前的1/36.8！
-这一结果，就来自加州大学圣迭戈分校、清华大学和南京大学等机构的最新研究：
-研究中，团队在DeepSeek V4.1-Flash的架构上，把编码器里的18层圈成一个循环块，用同一组权重连续跑了8轮。</p><p>这样一来，不仅每个Token的全局KV缓存占用降到了传统方案的1/36.8，还让同一台机器的并发承载能力大幅提升。
-在4张GB200的实测上，传统的逐层逐轮缓存方案，连1个128K请求都放不下，直接爆显存；换用论文新方法后，却一口气装下了38个！</p><p>在另一组8K输入、1K输出的并发测试中，新方案的峰值吞吐也达到了传统基线的3.6倍。
-这是怎么做到的？
-总的来说，这篇论文的核心思路是把Loop Transformer的多轮循环计算，嫁接到DeepSeek V4.1-Flash的共享缓存架构（CED）里，并让不同轮次共用同一份历史缓存。</p><p>先看Loop Transformer，顾名思义，它的核心就是让Transformer的部分网络层循环工作。
-拿这项研究中的18层来说，第一轮计算结束后，模型会把得到的中间状态重新送回这18层的入口，再用同一套权重计算一遍。</p><p><a href="a21-2">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>MSRA全新开源Agent框 1</title></head><body><p><a href="/">返回</a></p><p><b>MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness</b></p><p>量子位　12-06 12:13　共4页</p><p>Agent框架也有苦涩的教训
+henry 发自 凹非寺 量子位 | 公众号 QbitAI
+把精心设计的Agent脚手架全拆了，只留一个bash终端，居然比OpenAI、Anthropic和Google官方的原生框架还能打！</p><p>最近，来自微软亚洲研究院（MSRA）联合西安交通大学、浙江大学、复旦大学的研究团队，推出了一款开源Agent Harness——
+Freehand。
+在Freehand中，团队去掉了动辄几千词的系统提示词规矩、几十个预设专用工具，以及固定阈值的自动上下文压缩。</p><p>取而代之的是只给大模型约200词的运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，外加每轮一行实时显示开销的资源仪表盘。
+在横跨5大领域基准、3大前沿模型（GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon）的全面评测中，Freehand的平均得分不仅高出各家官方Harness（Codex、Claude Code、Gemini CLI）5.1%，还将单任务平均成本砍掉了49%，更在同机同步复测中跑出了最快的平均速度。</p><p>目前，该项目已在GitHub开源（采用MIT协议）并正式上线PyPI，感兴趣的朋友可以上手体验了！</p><p><a href="a21-2">下一页</a></p></body></html>
