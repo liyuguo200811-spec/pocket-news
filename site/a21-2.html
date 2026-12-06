@@ -1,10 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>最新研究：失眠怕不是缺维D了 2</title></head><body><p><a href="/">返回</a></p><p>2/3</p><p>如此一来，就不必只靠参与者自行回忆昨晚睡得好不好了。
-结果还真发现了规律。
-研究显示，维D水平最高的一组，比最低的一组平均每晚多睡了近20分钟，而且半夜醒来后，也能更快重新入睡。
-维D最高组与最低组对比
-而按照临床标准划分，维D缺乏的人比维D水平正常的人，平均每晚少睡了约23分钟。</p><p>维D缺乏组与正常组对比
-这一发现对中老年人来说，尤其值得关注。
-毕竟随着年龄增长，想睡个踏实觉本来就越来越不容易。而约翰斯·霍普金斯大学在介绍这项研究时也提到，老年人的睡眠障碍与痴呆、糖尿病、心血管疾病等健康问题的风险升高有关。</p><p>偏偏维D不足，又是个相当普遍的问题。
-早在2021年，华中科技大学同济医学院的研究人员在《柳叶刀》旗下期刊eClinicalMedicine发表的一项研究《Vitamin D status in Mainland of China： A systematic review and meta-analysis》就显示，我国大约有六成（63.2%）的成年人维D水平不充足，其中约两成（20.7%）已经达到缺乏标准。</p><p>所以科学家们建议，平时除了日常注意作息，咱们也可以多留意一下自己的维D摄入水平。
-如果长期很少晒太阳，担心自己缺维D，也可以问问医生是否需要检查或补充。
-不过，维D与睡眠之间究竟存在怎样具体的作用机制还有待进一步研究。</p><p><a href="a21">上一页</a> <a href="a21-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>DeepSeek爆改成循环T 2</title></head><body><p><a href="/">返回</a></p><p>2/3</p><p>为了防止算到后面把最开始的输入词给“忘了”，每一轮都会通过一个门控机制把原始输入特征重新“混”进来，相当于每轮思考都低头看一眼原题。
+如此反复，模型就能在不增加参数量的前提下，在预测下一个Token之前进行多轮计算，获得更深的网络表达能力。</p><p>但问题也随之而来。在实际推理过程中，每一轮循环产生的中间状态都可能不同，对应的KV缓存自然也会发生变化。
+如果按照传统方案，把每一轮的KV都保存下来，那么循环8轮，就意味着要为不同轮次分别维护缓存。
+这会让KV缓存随着循环次数不断膨胀，最终抵消Loop Transformer在参数量上的优势。</p><p>为了解决这个问题，研究团队盯上了DeepSeek V4.1-Flash已经采用的一套设计：因果编码器–解码器架构（CED）。
+具体来说，模型不再让每一层都独立保存一份覆盖长上下文的全局KV，而是由编码器中的少数层负责生成全局KV，后续解码器层共享读取。</p><p>与此同时，每一层只需要保留一个用于关注最近128个Token的短滑动窗口缓存（SWA）。这样一来，原本需要在不同层之间重复保存的长上下文信息，就能够被共享使用。
+但问题是：跨层共享有了，跨轮共享怎么办？
+如果直接把Loop Transformer接进来，负责写入全局KV的层每循环一轮，仍然会产生一份新的KV缓存。</p><p>研究团队为此做了两个关键改动。
+第一，把循环放在编码器里，让负责写入全局KV的层也参与循环。</p><p><a href="a21">上一页</a> <a href="a21-3">下一页</a></p></body></html>

@@ -1,11 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>最新研究：失眠怕不是缺维D了 1</title></head><body><p><a href="/">返回</a></p><p><b>最新研究：失眠怕不是缺维D了</b></p><p>量子位　12-05 13:18　共3页</p><p>想睡个好觉，原来咱还得关心下维D补的够不够。
-文婷 发自 凹非寺
-量子位 | 公众号QbitAI
-晚上翻来覆去总睡不着？你可能是缺维D了。
-全球顶尖的公共卫生学院、约翰斯·霍普金斯大学布隆伯格公共卫生学院最新公布的一项研究发现：
-体内维生素D水平越高的人，通常睡得越久；</p><p>而且就算半夜醒了，也能更快重新入睡。
-相反，那些缺乏维D的人，睡眠质量可能会更差。
-该研究由长期深耕认知衰老研究的约翰斯·霍普金斯大学博士生Diefei Chen，与长期研究睡眠及阿尔茨海默病的知名教授Adam Spira等人共同完成，目前已发表于权威期刊《The Journals of Gerontology： Series A》上。</p><p>好家伙，原来想睡个好觉，除了早睡早起，咱们还得关心一下身体里的维D够不够了（doge）。
-缺维D还真可能影响睡眠 提起维生素D，很多小伙伴首先想到的可能是补钙、晒太阳or骨骼健康。
-但谁橙想，它竟然还跟咱们的睡眠质量挂上了钩？</p><p>为了摸清其中的关联，研究团队对460名40岁以上、认知功能正常的中老年人（平均年龄约71岁，女性占52.8%）进行了血液样本检测与客观睡眠评估，并让他们戴上了腕部运动记录仪。
-重点观察他们每晚究竟睡了多久、入睡需要多长时间、躺在床上的时间里有多少真正睡着了，以及半夜总共醒了多久、每次醒来平均持续多长时间这五项睡眠指标。</p><p><a href="a21-2">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>DeepSeek爆改成循环T 1</title></head><body><p><a href="/">返回</a></p><p><b>DeepSeek爆改成循环Transformer！4张GPU就能循环8轮</b></p><p>量子位　12-05 17:22　共3页</p><p>循环放进编码器，真的更有用吗？
+把DeepSeek V4.1-Flash爆改成最近大火的Loop Transformer，会发生什么？
+答案是：同样循环8轮，每个token的全局KV占用，只有此前的1/36.8！
+这一结果，就来自加州大学圣迭戈分校、清华大学和南京大学等机构的最新研究：
+研究中，团队在DeepSeek V4.1-Flash的架构上，把编码器里的18层圈成一个循环块，用同一组权重连续跑了8轮。</p><p>这样一来，不仅每个Token的全局KV缓存占用降到了传统方案的1/36.8，还让同一台机器的并发承载能力大幅提升。
+在4张GB200的实测上，传统的逐层逐轮缓存方案，连1个128K请求都放不下，直接爆显存；换用论文新方法后，却一口气装下了38个！</p><p>在另一组8K输入、1K输出的并发测试中，新方案的峰值吞吐也达到了传统基线的3.6倍。
+这是怎么做到的？
+总的来说，这篇论文的核心思路是把Loop Transformer的多轮循环计算，嫁接到DeepSeek V4.1-Flash的共享缓存架构（CED）里，并让不同轮次共用同一份历史缓存。</p><p>先看Loop Transformer，顾名思义，它的核心就是让Transformer的部分网络层循环工作。
+拿这项研究中的18层来说，第一轮计算结束后，模型会把得到的中间状态重新送回这18层的入口，再用同一套权重计算一遍。</p><p><a href="a21-2">下一页</a></p></body></html>
