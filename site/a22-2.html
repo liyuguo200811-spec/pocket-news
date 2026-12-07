@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>DeepSeek爆改成循环T 2</title></head><body><p><a href="/">返回</a></p><p>2/3</p><p>为了防止算到后面把最开始的输入词给“忘了”，每一轮都会通过一个门控机制把原始输入特征重新“混”进来，相当于每轮思考都低头看一眼原题。
-如此反复，模型就能在不增加参数量的前提下，在预测下一个Token之前进行多轮计算，获得更深的网络表达能力。</p><p>但问题也随之而来。在实际推理过程中，每一轮循环产生的中间状态都可能不同，对应的KV缓存自然也会发生变化。
-如果按照传统方案，把每一轮的KV都保存下来，那么循环8轮，就意味着要为不同轮次分别维护缓存。
-这会让KV缓存随着循环次数不断膨胀，最终抵消Loop Transformer在参数量上的优势。</p><p>为了解决这个问题，研究团队盯上了DeepSeek V4.1-Flash已经采用的一套设计：因果编码器–解码器架构（CED）。
-具体来说，模型不再让每一层都独立保存一份覆盖长上下文的全局KV，而是由编码器中的少数层负责生成全局KV，后续解码器层共享读取。</p><p>与此同时，每一层只需要保留一个用于关注最近128个Token的短滑动窗口缓存（SWA）。这样一来，原本需要在不同层之间重复保存的长上下文信息，就能够被共享使用。
-但问题是：跨层共享有了，跨轮共享怎么办？
-如果直接把Loop Transformer接进来，负责写入全局KV的层每循环一轮，仍然会产生一份新的KV缓存。</p><p>研究团队为此做了两个关键改动。
-第一，把循环放在编码器里，让负责写入全局KV的层也参与循环。</p><p><a href="a22">上一页</a> <a href="a22-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>从looped到回环：脸谱心 2</title></head><body><p><a href="/">返回</a></p><p>2/3</p><p>回环模型引入了第三个刻度“复用”，于是也需要第四段命名：
+35B-A3B-L3B×8：总参数35B，单轮激活3B，回环参数3B，循环8次。
+四条硬规则随之确立：
+ASCII环境下×折叠为小写x，即“人看×，机器看x”。与之配套的四个中文名：总参数量、激活参数量、回环参数量、循环次数。</p><p>一句口诀方便记忆：A是空间上少算，L是深度上多算；B只属于参数，×只属于圈数。
+Dragon-1.0是脸谱心智将回环架构引入扩散Transformer（DiT）视频生成的首次大规模实践，即将发布，全程使用国产算力训练。</p><p>在部分视频生成任务上，Dragon-1.0的表现已逼近行业头部闭源模型（详情见LoopBench榜单）。
+同步发布的还有Dragon Jev，据介绍这是“全球首个Looped Diffusion Jev模型”，把回环的思想从像素空间延伸到预测式表征学习。</p><p>两条产品线，但背后反映的是一个共同命题：当参数复用成为一等的架构选择，视频生成的算力账要重新算了。
+LoopBench的一个基本立场，来自2026年学界的一项解耦研究：
+多出来的循环，收益大头不在于当前词元“想得更清楚”，而在于它为后续词元写下了更深的键值状态（KV）——深度可以部分转化为宽度。</p><p>同时，自适应退出机制让“循环几次”从模型的物理常量变成了推理时的旋钮。</p><p><a href="a22">上一页</a> <a href="a22-3">下一页</a></p></body></html>

@@ -1,7 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>MSRA全新开源Agent框 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>与强化学习之父Sutton在《苦涩的教训》里「人工规则终将被通用方法超越」的判断相呼应，Freehand团队指出，当前的Agent框架几乎都在做加法：系统提示词越堆越长，专用工具越包越多，上下文满了就再套一层外部压缩逻辑。</p><p>简单来说，就是大家都在拼命往脚手架里塞各种人类先验。
-而为了摸清当下的Agent脚手架到底混杂了多少人工先验，研究团队通过源码审读与API抓包，审计了Codex CLI、Claude Code、Gemini CLI、DeepSeek Harness、OpenCode、Pi等主流框架。</p><p>结果发现，在模型甚至还没看到具体任务之前，各大框架通常就已经提前预设了三件事：
-研究认为，面对早期能力较弱的模型，这些保姆级预设确实能挡住死循环与低级失误。
-但对如今已经足够智能的前沿模型来说，面对具体的报错信息与测试反馈，这些写死的条条框框反而成了限制与束缚，每轮交互还要白白烧掉大笔静态Token。</p><p>于是，Freehand采取了极简设计：给模型一个Shell、一份它自己的记忆和一块仪表盘，其余交给模型决定。
-在Freehand面向模型的一侧，初始静态前缀被砍到了仅约0.35K Token，核心设计包含四个组件：
-1、约200词的客观描述性提示词
-系统提示词只客观说明循环如何运转、有哪些工具、如何修改记忆文件以及状态栏各项数字的含义，不规定具体工作流，运行途中也不插入额外提醒。</p><p><a href="a21">上一页</a> <a href="a21-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>百万美金“掀翻”大模型牌桌！ 2</title></head><body><p><a href="/">返回</a></p><p>2/3</p><p>你想想看，这其实是一个极其拧巴的行业悖论。
+AI能力越强，企业就越想用它来重构业务、提升核心竞争力，可如果企业只能靠调用少数几家外部大厂的API接口来获取智能，调用得越深，对外部平台的依赖就越重，企业数据安全就越难保障。</p><p>表面上看，企业离AI越来越近了，实际上呢？
+企业离真正属于自己的核心AI资产，反而越来越远。。。
+怎么破除这种矛盾？答案其实很直接——
+企业需要摆脱对外部模型接口的长期依赖，建立一套能够在本地训练、评测、部署和持续更新的模型能力。</p><p>正如InfiX创始人、阿里达摩院M6前负责人杨红霞此前多次提到的判断：
+我相信未来每家公司都会需要大模型这样一个脚手架。我们希望把脚手架做到最便宜、最易用、入门门槛最低，让每一家企业或机构都有自己本地化部署的模型。
+而这也是InfiX一直坚持的技术初心。</p><p>想拥有自己的模型，首先得把训练门槛打下来
+过去企业为啥一直没法拥有自己的大模型？最直观的拦路虎就一个：
+当海外头部云厂商的算力资本开支飙到数千亿美元、单次预训练动辄烧掉几千万美金时，绝大多数实体企业连牌桌的边儿都摸不着。</p><p>可问题是，训个大模型，真的非得这么糟践算力吗？
+人脑每天处理极为复杂的思考，功耗不过20瓦上下，而今天训练一个超大模型，耗电耗能直逼一座全年无休运转的小型工厂。
+问题恰恰出在行业过去习以为常的「固定规模训练范式」上。</p><p><a href="a21">上一页</a> <a href="a21-3">下一页</a></p></body></html>

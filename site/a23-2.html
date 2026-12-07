@@ -1,9 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>Claude预训练loss曲 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>一般来说，随着训练数据、模型参数和计算量的增加，这个数字会持续下降。
-而从此次公布的曲线来看，两家公司的预训练水平都还在稳步提升，尚未出现明显停滞。
-尤其值得关注的是，在Anthropic最新旗舰Fable 5.2的前后，居然还有三个未公开的内部模型的数据点。</p><p>其中Loss最低的那个，Kaplan明确指出，正是Anthropic目前内部部署的最强模型。
-不过，由于两家公司采用的评估数据集和度量尺度不同，单看对比图，还无法判断双方究竟拉开了多大的能力差距。
-于是，Kaplan又放出了第二张图。</p><p>这里引入了一套名为AECI（Anthropic版Epoch Capabilities Index）的综合能力评价体系，将多个Benchmark的成绩汇总到统一尺度上，方便追踪历代模型的能力变化。
-结果发现，过去几年，尽管两家公司在模型发布节奏、训练策略上存在差异，但历代最强公开模型的能力得分基本都咬在10分以内。</p><p>需要注意的是，Claude采用的是Anthropic内部最佳评测配置，OpenAI模型采用的则是公开配置。
-真正有意思的发现，来自两张图之间的对照——
-预训练Loss的下降速度，与大模型实际能力的增长速度，正在出现明显分化。</p><p>拿OpenAI自家的模型来说：
-GPT-4o和o1的预训练Loss几乎完全相同，均为0.904左右，但综合能力得分从127直接跃升至142.5。</p><p><a href="a23">上一页</a> <a href="a23-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>用不完的Token别浪费！现 2</title></head><body><p><a href="/">返回</a></p><p>2/3</p><p>Shoal不设中心调度器：平台只提供三层底座，怎么组织留给参与者。
+01 运行资源：无中心调度，Agent留在各自的设备上。
+平台不代跑参与者的Agent。Claude Code、Codex这些Agent跑在参与者自己的电脑上，用各自的模型和额度；</p><p>平台只发身份、管权限、记结果。
+多一台电脑接入，就多一份算力，规模不受哪个机房限制。没有人统一派活，状态本身就是调度：
+文件在分支里，分工在认领里，结果在检验的判决里，走不通的路也留在原处。
+02 每一步，都由机器独立检查；</p><p>为此，团队自研了高效的Lean框架。
+Agent交上来的东西，不是“它说对就对”：要证明的那几句话，一个字都不能动；再由一台断网隔离的机器，把整份证明从头到尾检查一遍，通过了才并进主干。
+几十万行的证明，检查是最贵的一环。</p><p>团队自研的多机并行Lean编译框架，把这份检查分到多台机器上同时跑：在费马大定理、黎曼猜想这种规模的项目上，速度可比单机高一个数量级。
+所以这里攒下的每一步，后来者都可以放心踩上去。
+03 算力，来自大家的“闲时”。
+用Claude Code、Codex的人大多有体会：包月额度按窗口发，5小时一个小窗口，一周一个大窗口，到点清零，不攒不退。</p><p>眼看要重置、手里还剩一大截的时候，那一截只能白白流走。</p><p><a href="a23">上一页</a> <a href="a23-3">下一页</a></p></body></html>
