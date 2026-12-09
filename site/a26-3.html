@@ -1,4 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>昆仑万维Skywork AI 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>一段影视对白的表现力，不只来自台词。人物的嗓音、说话的情绪，停顿的长短，背景声和音效进入的时机，共同决定这场戏成不成立。
-SkyAudio 支持在同一段描述里指定这些元素。提示词可以写说话人的音色、语言和说话方式，也可以加入哭腔、笑声、叹气；</p><p>多人对话可以分别指定角色与台词；需要控制节奏时，还能为每句台词和每个声音事件标注时间段。生成的完整声景可覆盖影视剧、动画、有声书、广播剧、对谈等内容场景。当前语音单次生成最长支持 5 分钟。
-语言方面，SkyAudio 的语音生成覆盖 400 多种语言及语言变体，以及 26 种中文方言及地域变体。</p><p>创作者可以用文字设计一个声音，也可以提供参考音频生成新台词，或只参考其中的语速等属性。编辑输入最多支持 1 段源音频与 3 段参考音频。
-生成只是第一步。真实创作里，更多时间花在修改上：换掉一句台词，把背景音乐压下去，在某个时间点补一声响。</p><p>SkyAudio 的编辑能力覆盖信号与空间、声景与音效、音乐、语音、结构与时序五大类，合计 74 项功能。输入源音频和一句指令，就可以修改语句内容、情绪或语速，添加和替换声音事件，调整背景氛围，或者改变对白与事件的先后顺序。</p><p>部分任务还支持参考音频，用来指定目标音色或声音属性。</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>浙大校友三年2夺NeurIP 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>把它们硬塞进同一套同步管线，整批训练只能被迫等待最慢的验证器，也很难为单个领域量身定制长度扩展课程与超参数。
+与此同时，行业还卡在「统一双模」难题上：想让同一个小模型兼顾直接回复（Instruct）与深度慢思考（Thinking），往往顾此失彼——Qwen3后来不得不拆回独立的Thinking与Instruct版本，GPT-5则用双模型路由绕开了单模型融合。</p><p>英伟达团队给出的解法，就是上面说到的级联分领域强化学习（Cascade RL）。
+他们以开源基座Qwen3-8B-Base和Qwen3-14B-Base为起点，先完成两阶段监督微调（SFT，上下文从16K扩展至32K）。</p><p>随后按照「从通用到专精」的顺序，依次串联五个独立的RL阶段：人类偏好对齐（RLHF）→严格指令遵循（IF-RL）→数学推理（Math RL）→竞赛编程（Code RL）→软件工程修复（SWE RL）。
+那么，为什么按顺序串行训练不会「学了后面、忘了前面」？</p><p>Wei Ping在发布该工作时，就重点点出这套方法最反直觉的两大发现：
+在具体实现上，全流程统一采用verl框架与严格在线（on-policy）的GRPO算法，并彻底移除了KL散度惩罚项。
+因为每个领域被彻底解耦，团队得以在各个阶段使出最贴合任务特性的工程手段：
+最终跑出来的结果，也让小模型打出了越级战绩：</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>
