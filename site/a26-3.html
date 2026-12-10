@@ -1,7 +1,13 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>浙大校友三年2夺NeurIP 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>把它们硬塞进同一套同步管线，整批训练只能被迫等待最慢的验证器，也很难为单个领域量身定制长度扩展课程与超参数。
-与此同时，行业还卡在「统一双模」难题上：想让同一个小模型兼顾直接回复（Instruct）与深度慢思考（Thinking），往往顾此失彼——Qwen3后来不得不拆回独立的Thinking与Instruct版本，GPT-5则用双模型路由绕开了单模型融合。</p><p>英伟达团队给出的解法，就是上面说到的级联分领域强化学习（Cascade RL）。
-他们以开源基座Qwen3-8B-Base和Qwen3-14B-Base为起点，先完成两阶段监督微调（SFT，上下文从16K扩展至32K）。</p><p>随后按照「从通用到专精」的顺序，依次串联五个独立的RL阶段：人类偏好对齐（RLHF）→严格指令遵循（IF-RL）→数学推理（Math RL）→竞赛编程（Code RL）→软件工程修复（SWE RL）。
-那么，为什么按顺序串行训练不会「学了后面、忘了前面」？</p><p>Wei Ping在发布该工作时，就重点点出这套方法最反直觉的两大发现：
-在具体实现上，全流程统一采用verl框架与严格在线（on-policy）的GRPO算法，并彻底移除了KL散度惩罚项。
-因为每个领域被彻底解耦，团队得以在各个阶段使出最贴合任务特性的工程手段：
-最终跑出来的结果，也让小模型打出了越级战绩：</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>国产灵巧手赛道跑出黑马！成立 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>骨端之间可以相对滚动、滑动，再加上肌腱、韧带等软组织的配合，既能灵活运动，又能顺应外力调整姿态。
+Hyperhands把这套运动机理搬到了F1上，让机械结构本身承担一部分智能。
+没有销轴的仿生柔性关节，能弯曲、能侧摆，遇到外力还能让一让，外力一撤，又能自己弹回来。</p><p>有了这样的结构，一些活儿甚至可以少让算法操点心。
+比如抓起一块奇形怪状的石头，人类哪会提前计算每根手指应该弯曲多少度？
+手指碰到石头，自然而然就顺着它的轮廓贴上去了。
+F1也可以借助关节自身的柔顺性，完成类似的动作。
+整只F1拥有37个自由度，其中手部35个、小臂2个，包含19个主动自由度。</p><p>Hyperhands还专门做了跨关节弹性设计，尽可能减少关节之间的相互干扰，让五根手指各动各的。
+关节都这么像人了，驱动方式也得跟上。
+F1采用腱绳驱动，叠加掌指关节与腕部直驱。腱绳就相当于人类的肌腱，电机拉动绳子，带动手指运动。</p><p>但这条路线的仿生程度高，工程化难度更高。
+绳子在手指、手掌内部穿来穿去，摩擦、挤压、长期受力后的形变，都会影响力的传递。
+电机使了十分劲儿，最后传到指尖的还有几分？
+这笔账算不明白，机器人很难拿捏好手上的力道。
+Hyperhands专门设计了低摩擦复合腱绳通道，再配合高抗蠕变腱绳和防串扰结构，提高力控透明度。</p><p>再加上全手触觉和腕部视觉，F1的力控精度达到0.05N，重复精度达到±0.2mm。</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>

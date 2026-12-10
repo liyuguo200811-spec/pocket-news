@@ -1,4 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>大公司怎么用 Mac？聊聊我 3</title></head><body><p><a href="/">返回</a></p><p>3/5</p><p>审核人员可以在同一台 Mac 上打开图片，改掉框错的位置，补上模型漏掉的问题。改过的照片还能作为下一轮训练和评估的样本。这样一来，算法团队拿到一批新照片，可以直接在 MacBook Pro 上跑一遍模型，有标错的地方就顺手改掉，省得把照片传到服务器上再等结果。</p><p>汪氏皮影是陕西华县皮影戏的一支家族传承，至今已传了五代。这支团队由第五代传承人党飞华主理，他们平时既做皮影雕刻和创作，也整理、研究老皮影藏品。
-在整理皮影资料这件事上，党飞华此前就和清华大学博士后研究员姚智皓有过合作。</p><p>汪氏皮影与姚智皓创办的五天晴工作室一起，用 Mac Studio 搭建了一套叫「数字影箱」的 AI 皮影资料库。团队可以在本机查找已有的皮影造型和纹样，也可以输入关键词，让模型生成新的皮影图案。
-党飞华还讲解了团队如何用本地模型修补老皮影的数字图像。</p><p>团队用多年积累的藏品图像，在 Mac Studio 上对千问模型做了微调，再把训练好的模型部署到 MacBook Pro 上。据团队介绍，他们已经用这套工具为 200 多件皮影做了数字修补。
-汪氏皮影会把原片和修补稿放在一起，用配备 PROLED XDR 显示屏的 MacBook Pro 时，研究者可以直接用手指在屏幕上滑动，来回查看同一处刻纹修补前后的样子。</p><p>团队还会把刻法相近的藏品放在旁边一起看，讨论这段线条该怎么接时，也能有据可循。</p><p><a href="a30-2">上一页</a> <a href="a30-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>一日一技｜借 ESP8266 3</title></head><body><p><a href="/">返回</a></p><p>3/6</p><p>待开机状态检查这里默认只保留约 2 分钟，超时就会标成「未送达」，这样可以避免一条过期指令在板子恢复后突然补发。费用方面，Worker 选择免费额度完全够用，ESP8266 用手机充电器供电，一天几毛钱电费都算夸张。
+这一步跟云无关，却最容易被跳过。</p><p>你需要先在 NAS 或主板 BIOS 里打开 Wake-on-LAN（网络唤醒），然后关掉会切断网卡待机供电的节电选项（很多主板上叫 ErP、深度休眠一类）。
+NAS 关机或睡眠后，不妨看一眼网口，确保待机灯还应亮着。最后记下 NAS 有线网卡的 MAC 地址以及它所在网段的广播地址（例如 192.168.10.0/24 的广播是 192.168.10.255）。</p><p>ESP8266 必须和 NAS 在同一二层网络。路由器不能开 AP 隔离或客户端隔离，否则无线侧发出的广播到不了有线网卡，唤醒会失败。
+仓库里的 worker/ 就是云端部分。你需要准备：
+cd worker npm install npx wrangler login 设置两把密钥（只存在 Cloudflare，不要写进仓库）：</p><p><a href="a30-2">上一页</a> <a href="a30-4">下一页</a></p></body></html>

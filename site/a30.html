@@ -1,4 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>大公司怎么用 Mac？聊聊我 1</title></head><body><p><a href="/">返回</a></p><p><b>大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法</b></p><p>少数派　12-09　共5页</p><p>在近期举行的一场 Apple at Work 活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。
-不过，三顿半的咖啡空罐有大、小两种，参加「返航计划」的用户会按两种空罐各自的数量获得相应积分。</p><p>据介绍，回收量最高的一次，三顿半在三天里收回了 830 万颗空罐。要在这么短的时间里，光靠人工把这些罐子按大小数清楚，还要一笔不差地把积分记到每位用户的账上，几乎是不可能的事。
-于是，三顿半把数罐子的工作交给了 Mac。</p><p>三顿半在办公室的一台 Mac mini 上部署了自己训练的图像识别模型，用来识别照片里的空罐，并分别统计大罐和小罐的数量。
-为了让模型认得出一整盒空罐，三顿半先自己拍了一批照片。罐子有的正放、有的侧放，拍摄时的光线、距离和罐子的数量也各不相同。</p><p>团队把照片里的罐子逐一标注，再用这些样本在 Mac mini 上训练模型。毕竟在实际回收时，用户带来的空罐有多有少，有的码得整齐、有的则大小混在一起。无论罐子怎么摆，模型都得从工作人员拍下的照片里分清大罐和小罐。</p><p><a href="a30-2">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>一日一技｜借 ESP8266 1</title></head><body><p><a href="/">返回</a></p><p><b>一日一技｜借 ESP8266 实现 NAS 远程开机</b></p><p>少数派　12-10　共6页</p><p>Matrix 首页推荐
+Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。
+文章代表作者个人观点，少数派仅对标题和排版略作修改。</p><p>AI 创作声明：本文由作者基于亲身搭建与联调经验撰写大纲与事实核对，正文由 AI 辅助起草并经作者审阅修改。方案实现、代码与验证均为作者本人完成。
+家里搭了 NAS 之后，最省心的用法一般是平时关机或睡眠，用的时候再远程开机。</p><p>毕竟备份、下载、相册同步这些服务，不需要 24 小时挂着，电费、噪音、硬盘寿命倒是实打实的。
+问题在于，关机后常用的 QuickConnect、花生壳、Cloudflare Tunnel 统统帮不上忙——机器如果没起来，隧道和内网穿透也会跟着下线。</p><p>少数派此前有篇 《家里搭建了 NAS 需要远程访问？这几个步骤很重要》 把「有公网 IP → DDNS → 端口转发」这一套讲得很清楚，但那篇文章针对的是机器已经开机后怎么从外面连进去，本文想解决的是更前面的一步：如果机器还关着，怎么安全地把它叫醒。</p><p>本方案尽量不依赖公网 IP、不做端口转发、也不把 NAS 直接暴露到公网。完整代码开源在 nas-wake-cloudflare。
+传统远程开机，常见思路是：</p><p><a href="a30-2">下一页</a></p></body></html>

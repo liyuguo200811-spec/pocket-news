@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>一日一技｜借 ESP8266 6</title></head><body><p><a href="/">返回</a></p><p>6/6</p><p>确认 ESP 已在串口里稳定 poll 空闲，将 NAS 置于关机或睡眠状态，确认网口待机灯仍亮；然后关掉手机的 Wi-Fi，只用蜂窝数据打开开机页，输入密码、开机，等页面变为「待开机」后，一轮轮询内串口应该出现「要开机 → 魔术包已发出 → 已回报消费」；</p><p>页面则应该变为「指令已消费」。然后可以检查 NAS 是否开始启动。
+注意，「指令已消费」只表示魔术包已经发出，不保证系统已经进桌面。若要以后做「真的起来了没有」的探测则是另一件事；开机指令本身应保持简单、可重试、幂等——重复发魔术包通常是无害的。</p><p>对照开头提到那篇远程访问教程，可以这样理解两者的关系：
+两者并不互斥。很多人的最终形态是：
+CF Tunnel 很香，但它的前提是出口设备必须醒着，NAS 自己当隧道出口时，关机自然等于隧道一起消失——所以仍然需要局域网里有一台「永远醒着的小东西」来发魔术包。</p><p>本方案中的 ESP8266 刚好胜任。
+远程访问 NAS 和远程唤醒 NAS 是两件不同的事。</p><p><a href="a30-5">上一页</a> <a href="a29">上一篇</a> <a href="a31">下一篇</a></p></body></html>
