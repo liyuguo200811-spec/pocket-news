@@ -1,6 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>一日一技｜借 ESP8266 2</title></head><body><p><a href="/">返回</a></p><p>2/6</p><p>这条路在国内经常卡在第一步。移动宽带大量是内网，即便电信、联通给了公网 IP，也往往是动态的，所以还要再叠 DDNS。更麻烦的是只要往外开端口，攻击面就跟着扩大，开机这种事最后还是不要冒着「谁都能打到你家路由器」的风险。</p><p>现成的方案也有不少：
-而我手上正好有一块 ESP8266 NodeMCU，本着生命不息、折腾不止的原则，就自己做了这一套。我想要的体验很简单：出门在外，手机打开一个网页，输入密码，按一下「开机」，几秒到十几秒后，家里的 NAS 开始启动。</p><p>家里路由器不用为这件事做任何端口转发。
-要实现它关键只有一点：外网只负责「登记一下想开机」，真正发魔术包的动作，必须发生在家里局域网里。
-整套东西有三块：
-手机浏览器 │ HTTPS 打开开机页、输入密码 ▼ Cloudflare Worker（网页 + 接口 + 状态） ▲ │ 家里的 ESP8266 每隔几秒来问一次 │ ESP8266（常开、功耗很低） │ 看到「待开机」 │ 向局域网广播发 Wake-on-LAN 魔术包 ▼ NAS 网卡被叫醒 → 开机 不同角色的分工如下：
-网页密码和设备令牌是两把钥匙：浏览器只能用开机密码；</p><p>ESP 只能用设备令牌。这样一来猜错密码不会改状态；没有令牌也轮询不到真指令。</p><p><a href="a30">上一页</a> <a href="a30-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>Things 没有 Wind 2</title></head><body><p><a href="/">返回</a></p><p>2/5</p><p>接下来，我打算逐个击破，为创建任务、分配任务、查看任务以及标记完成这四个动作分别找到使用场景以及解决方案。
+最后，通过日复一日的使用对每个场景的解决方案进行优化，以达到更高的使用效率和更细致的使用体验。
+硬件方面，必备的是 Windows 电脑一台和 iPhone 手机一台，这也是我们跨生态解决方案的主角。</p><p>另外，如果你有 Apple Watch 的话就是锦上添花了。
+软件方面，必备的是 Things 3 for iPhone 和快捷指令这两款应用，Windows 电脑上则推荐安装免费版的 Quicker 即可。
+既然 Windows 电脑是我的主力工作电脑，那么我自然希望可以在 Windows 电脑上直接创建任务，这样一来我可以直接采用聊天工具、网页或者文件中的文本作为任务标题，免去了在 iPhone 上手动输入的麻烦。</p><p>第一步，在 Things 3 for iOS 中启用「邮寄至 Things」功能，并拷贝邮箱地址。通过这个应用自带的功能，我们就可以直接在 Windows 电脑上为 Things 创建任务了。不过，通过常规方法发送邮件的方式影响了创建任务的体验，下一步我们来进行优化。</p><p><a href="a30">上一页</a> <a href="a30-3">下一页</a></p></body></html>

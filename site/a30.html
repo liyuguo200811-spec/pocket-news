@@ -1,6 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>一日一技｜借 ESP8266 1</title></head><body><p><a href="/">返回</a></p><p><b>一日一技｜借 ESP8266 实现 NAS 远程开机</b></p><p>少数派　12-10　共6页</p><p>Matrix 首页推荐
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>Things 没有 Wind 1</title></head><body><p><a href="/">返回</a></p><p><b>Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案</b></p><p>少数派　12-11　共5页</p><p>Matrix 首页推荐
 Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。
-文章代表作者个人观点，少数派仅对标题和排版略作修改。</p><p>AI 创作声明：本文由作者基于亲身搭建与联调经验撰写大纲与事实核对，正文由 AI 辅助起草并经作者审阅修改。方案实现、代码与验证均为作者本人完成。
-家里搭了 NAS 之后，最省心的用法一般是平时关机或睡眠，用的时候再远程开机。</p><p>毕竟备份、下载、相册同步这些服务，不需要 24 小时挂着，电费、噪音、硬盘寿命倒是实打实的。
-问题在于，关机后常用的 QuickConnect、花生壳、Cloudflare Tunnel 统统帮不上忙——机器如果没起来，隧道和内网穿透也会跟着下线。</p><p>少数派此前有篇 《家里搭建了 NAS 需要远程访问？这几个步骤很重要》 把「有公网 IP → DDNS → 端口转发」这一套讲得很清楚，但那篇文章针对的是机器已经开机后怎么从外面连进去，本文想解决的是更前面的一步：如果机器还关着，怎么安全地把它叫醒。</p><p>本方案尽量不依赖公网 IP、不做端口转发、也不把 NAS 直接暴露到公网。完整代码开源在 nas-wake-cloudflare。
-传统远程开机，常见思路是：</p><p><a href="a30-2">下一页</a></p></body></html>
+文章代表作者个人观点，少数派仅对标题和排版略作修改。</p><p>自从 Cultured Code 在 2017 年发布了全新的 Things 3，我就一直将其作为自己的主力 GTD 工具。直到换了现在的工作后，因工作需要把工作电脑换成了 Windows 系统的笔记本电脑，因此无奈更换了 GTD 工具。</p><p>在经过一番番的尝试后，我最终选定了滴答清单并使用了 1 年多的时间, 不过，滴答清单虽然在功能和多平台支持上可以完美解决我的需求，但我心中仍一直对 Things 念念不忘，此中缘由不再展开。
+借着滴答清单会员到期的契机，我下定决心开始探寻如何在跨生态的情况下正常使用 Things。</p><p>到现在已经 2 个月过去了，这套系统目前运转正常，我很开心自己终于又找回了使用 Things 的喜悦，也想把这套系统介绍给有同样需求的人，希望可以给你们一些参考。
+首先，我们需要根据自己的日常使用习惯和真实需求来搞清楚自己到底要通过 Things 来做什么事情。</p><p>对于我来说，我需要通过 Things 来完成创建任务、分配任务、查看任务以及标记完成这四个动作。</p><p><a href="a30-2">下一页</a></p></body></html>
