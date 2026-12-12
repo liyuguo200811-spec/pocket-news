@@ -257,6 +257,11 @@ def main() -> int:
                 ps.append(esc(m.get("time", "")))
                 ps.extend(esc(x) for x in split_paras(m.get("text", ""), 110))
             ps.append(pager(pno, len(mchunks), ly_url))
+            if pno == 1:
+                ps.append('<form action="/api/talk" method="post">跟三叶说话<br/>'
+                          '暗号 <input type="text" name="pin" size="10"/><br/>'
+                          '想说的话 <input type="text" name="text" size="24"/><br/>'
+                          '<input type="submit" value="发给三叶"/></form>')
             ps.append('<a href="/">回首页</a>')
             put(ly_file(pno), shell(MSG_TITLE, ps))
 
