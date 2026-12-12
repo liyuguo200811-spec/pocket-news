@@ -69,6 +69,8 @@ def split_paras(text: str, target: int = 110) -> list:
 
 
 def pager(page_no: int, npages: int, url_for) -> str:
+    if npages <= 1:
+        return ""
     parts = []
     for i in range(1, npages + 1):
         parts.append(str(i) if i == page_no else '<a href="%s">%d</a>' % (url_for(i), i))
@@ -77,14 +79,27 @@ def pager(page_no: int, npages: int, url_for) -> str:
     return " ".join(parts)
 
 
-def render_list(items, page_no, npages, url_for, cats, brand, sub, start_no, extra="") -> str:
+# 三叶留言
+MSG_TITLE = "三叶留言"
+MSG_HOME_SHOW = 2       # 首页显示最近几条
+MSG_HOME_CLIP = 70      # 首页每条截断到多少字
+MSG_PAGE = 10           # 留言页每页几条
+
+
+def clip_text(s: str, n: int = MSG_HOME_CLIP) -> str:
+    s = (s or "").strip()
+    if len(s) <= n:
+        return s
+    return s[:n].rstrip("，、；： ") + "…"
+
+
+def render_list(items, page_no, npages, url_for, cats, brand, sub, start_no, extra=()) -> str:
     nav = " ".join('<a href="cat-%s">%s</a>' % (slug, name) for name, slug in cats)
     paras = ["<b>%s</b>" % esc(brand)]
     if sub:
         paras.append(esc(sub))
     paras.append(nav)
-    if extra:
-        paras.append(extra)
+    paras.extend(extra)
     for i, it in enumerate(items):
         paras.append('%d <a href="%s">%s</a>'
                      % (start_no + i, it["id"], esc(it["title"])))
@@ -206,12 +221,44 @@ def main() -> int:
     def all_file(i):
         return "index.html" if i == 1 else "list-%d.html" % i
 
+    # --- 三叶留言（独立文件，抓取/构建都不会覆盖它）---
+    msg_path = ROOT / "data" / "messages.json"
+    msgs = []
+    if msg_path.exists():
+        msgs = json.loads(msg_path.read_text(encoding="utf-8")).get("messages", [])
+
     for pno, chunk in enumerate(chunks, 1):
+        extra = []
+        if pno == 1:
+            if msgs:
+                extra.append("<b>%s</b>" % MSG_TITLE)
+                for m in msgs[:MSG_HOME_SHOW]:
+                    extra.append(esc(m.get("time", "")) + "　"
+                                 + esc(clip_text(m.get("text", ""))))
+                extra.append('<a href="liuyan">全部 %d 条</a>' % len(msgs))
+            if mats:
+                extra.append('<a href="sucai">素材库 %d张</a>' % len(mats))
         put(all_file(pno), render_list(chunk, pno, npages, all_url, cat_pairs,
                                        brand, head if pno == 1 else "",
-                                       (pno - 1) * PER_PAGE + 1,
-                                       ('<a href="sucai">素材库 %d张</a>' % len(mats))
-                                       if (pno == 1 and mats) else ""))
+                                       (pno - 1) * PER_PAGE + 1, extra))
+
+    # 留言总览页
+    if msgs:
+        def ly_url(i):
+            return "liuyan" if i == 1 else "liuyan-%d" % i
+
+        def ly_file(i):
+            return "liuyan.html" if i == 1 else "liuyan-%d.html" % i
+
+        mchunks = [msgs[i:i + MSG_PAGE] for i in range(0, len(msgs), MSG_PAGE)]
+        for pno, chunk in enumerate(mchunks, 1):
+            ps = ["<b>%s</b>" % MSG_TITLE, "共 %d 条" % len(msgs)]
+            for m in chunk:
+                ps.append(esc(m.get("time", "")))
+                ps.extend(esc(x) for x in split_paras(m.get("text", ""), 110))
+            ps.append(pager(pno, len(mchunks), ly_url))
+            ps.append('<a href="/">回首页</a>')
+            put(ly_file(pno), shell(MSG_TITLE, ps))
 
     # --- 分类页 ---
     for name, slug in cat_pairs:
