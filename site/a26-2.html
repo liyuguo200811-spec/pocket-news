@@ -1,7 +1,13 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>谷歌新版AlphaFold模 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>by the way，既然白嫖，谷歌还是留了一手：免费层提交的数据可能会被用于改进自家产品，商用或涉及隐私的场景记得切付费API档，咳咳～
-至于另一边的AlphaFold Kinome，这次不光是预测蛋白质长什么样，而是进一步尝试绘制细胞内部的信号传导网络，找出蛋白质之间究竟如何传递信号。</p><p>配合欧洲生物信息研究所，Google还公开了超过1.5亿条预测数据，面向非商业科研免费开放。
-整体来看，这次的俩更新直接顶替了8月份发的的Gemini 3.5 Transcribe，把语音转写拆成两条路线，顺手启用了全新的Gemini Audio命名体系。</p><p>其中，Gemini Transcribe Live 1专攻实时流式音频，支持88种语言。
-在谷歌的官方用例中，Gemini Transcribe Live 1主打背景声、语音客服和实时语音Agent。
-技术上，Live 1这次主要针对压缩的电话音质（8kHz）、嘈杂的背景声、突然的打断（比如简短的yes）以及长串字母数字进行了专门优化。</p><p>后续可以期待一波在户外、人群密集的转录测试。
-Gemini Transcribe 1则负责离线批处理，支持93种语言。
-除了能一口气吞下8小时录音，它还会输出词级时间戳（word-level timestamps），方便直接拿去做字幕对齐或合规审查。</p><p><a href="a26">上一页</a> <a href="a26-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>Qwen-SVG离大谱，连声 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>不仅能正儿八经说英语，连语调的抑扬顿挫都给写出来了。
+连鸟叫，Qwen也能用代码模拟。
+甚至还能模仿蜡笔小新祝福大家新年快乐：
+光听可能还没什么感觉，咱再扒拉一下背后的源码，就有点意思了。
+文件里面找不到任何音频素材的引用链接，取而代之的是一行行记录着频率成分、量化系数、能量参数的代码。</p><p>比如刚刚那首单簧管圆舞曲的源码中，就有这么一行：
+&lt;cosine at=”9.536s” gainOffsetDb=”-20″ bins=”50:-9″/&gt;
+这里记录的是9.536秒处音频窗口的频率序号、量化系数及增益偏移。</p><p>类似的代码沿着时间轴排列起来，就构成了整段音乐的声学表征。
+也就是说，Qwen连声音本身长什么样，都给写进了代码里。
+把源码下载下来，直接用浏览器打开，就能听到经JavaScript解码重建出来的声音。
+在视觉生成上，Qwen这次也玩得相当细。</p><p>比如下面这张紫花与茶杯的照片，CodeImage直接用代码给复刻了一遍。
+仔细看看，花瓣上深浅不一的紫色、茶汤的色泽，甚至玻璃杯那种半透明的质感都有。
+而这些视觉细节，在代码里都有迹可循。
+扒拉一下源码就能发现，比如，物体的轮廓由&lt;path&gt;路径勾勒，颜色与光影的过渡由&lt;linearGradient&gt;渐变描述，玻璃的通透感则通过透明度来实现。</p><p>而且，不同物体及其组成部件，在代码里还有各自的分组。</p><p><a href="a26">上一页</a> <a href="a26-3">下一页</a></p></body></html>
