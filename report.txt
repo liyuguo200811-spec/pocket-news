@@ -1,34 +1,36 @@
-口袋新闻 · 体积报告（2026-12-13 17:28）
+口袋新闻 · 体积报告（2026-12-13 20:10）
 ====================================================
-文件总数        : 153 个
-全部文件合计    : 184434 字节（gzip 后 130431 字节）
-列表页最大      : 1728 字节（预算 3072）
-正文页平均/最大 : 1616 / 2288 字节（预算 8192）
+文件总数        : 155 个
+全部文件合计    : 185573 字节（gzip 后 131276 字节）
+列表页最大      : 1749 字节（预算 3072）
+正文页平均/最大 : 1588 / 2288 字节（预算 8192）
 
 链接形式        : 扩展名省略（a01 而非 a01.html），避免 308 重定向
 
 逐个文件：
   文件                      字节    gzip
-  a01.html              1837    1310
-  a02.html              1949    1348
-  a03.html              2011    1254
-  a04.html              1958    1257
-  a05.html              2053    1286
-  a06.html              2014    1295
-  a07.html              2026    1204
-  a08.html              1890    1265
-  a09.html              1937    1237
-  a10.html              1572    1099
-  a11.html              1471    1010
-  a12.html              1653    1132
-  a13.html              1947    1249
-  a14.html              1628    1054
-  a15.html              2245    1348
-  a16.html              1438     933
-  a17.html              1482     961
-  a18.html              1990    1298
-  a19.html              1707    1116
-  a20.html              1906    1212
+  a01.html              1791    1250
+  a02.html              1962    1196
+  a03.html              1982    1219
+  a04.html              1924    1248
+  a05.html              2037    1291
+  a06.html              1755    1160
+  a07.html              1929    1258
+  a08.html              1985    1239
+  a09.html              2026    1205
+  a10.html              1890    1265
+  a11.html              1937    1236
+  a12.html              1572    1098
+  a13.html              1471    1011
+  a14.html              1790    1138
+  a15-2.html            1109     812
+  a15.html              1363     909
+  a16.html              1364     930
+  a17-2.html            1374     950
+  a17.html              1282     869
+  a18.html              1509     993
+  a19.html              1911    1289
+  a20.html              1784    1111
   a21-2.html            2162    1472
   a21-3.html            2066    1358
   a21.html              2288    1438
@@ -75,25 +77,25 @@
   a31-5.html            1700    1142
   a31-6.html            1638    1170
   a31.html              1752    1213
-  a32.html               935     683
-  a33.html               769     569
+  a32.html               722     537
+  a33.html               857     644
   a34.html               712     565
-  a35.html               881     663
-  a36.html               552     411
-  a37.html               722     538
-  a38.html               657     488
-  a39.html               829     635
-  cat-guoji.html        1142     809
+  a35.html               899     656
+  a36.html               699     518
+  a37.html               552     411
+  a38.html               806     597
+  a39.html               890     668
+  cat-guoji.html        1163     809
   cat-keji-2.html        938     665
-  cat-keji.html         1464     991
-  cat-rebang.html       1078     730
+  cat-keji.html         1453     976
+  cat-rebang.html       1072     723
   cat-shendu.html       1121     790
-  cat-yaowen.html       1076     746
-  index.html            1728    1106
-  list-2.html           1392     924
-  list-3.html           1445     955
-  list-4.html           1425     960
-  list-5.html           1084     708
+  cat-yaowen.html       1085     761
+  index.html            1749    1128
+  list-2.html           1406     939
+  list-3.html           1429     931
+  list-4.html           1407     943
+  list-5.html           1096     711
   liuyan.html            855     599
   sc01.html              789     639
   sc02.html              784     609
