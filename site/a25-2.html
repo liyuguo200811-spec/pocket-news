@@ -1,9 +1,13 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>早报｜GPT-6.3 Ast 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>🧰雷鸟展示双目全彩眼镜 iO+，光引擎缩到 0.15 立方厘米
-📹曝可灵视频模型 4.5 预览版据称已开始小范围测试
-📱高德地图上线观星功能，手机对着天空就能辨认星座
-🔓宇树开源机器人技能库，提供绘画、下棋和叠衣演示
-🧠Meta 发布个人 AI 助手评测 PSIVal，把任务放进数月的模拟生活
-💰乐高母公司拟全资收购乐高乐园运营商默林娱乐
-🔋民航局拟调整充电宝乘机规则，每人最多携带两块
-🛒山姆回应第三方低价会员卡，建议通过正规渠道办卡
-OpenAI 发布新一代旗舰模型 GPT-6.3 Astra。</p><p>新版开始在 ChatGPT 和 Codex 向 Plus、Pro、Business、Edu 和 Enterprise 用户推出，开发者也可以通过 API 调用。Plus、Pro 和 Business 的模型用量上限增至 6.2 Astra 的三倍，API 维持上一代定价。</p><p>Astra 可以直接处理音频，也能把一段视频的多帧一起编码。遇到整段视频中需要细看的部分，模型可以回到几秒画面，用更高帧率复查。OpenAI 展示过一段 AI 生成的网球对打视频，模型结合击球声和球在画面中的运动，估算了球的三维轨迹，并把轨迹叠回原片。</p><p><a href="a25">上一页</a> <a href="a25-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>Qwen-SVG离大谱，连声 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>不仅能正儿八经说英语，连语调的抑扬顿挫都给写出来了。
+连鸟叫，Qwen也能用代码模拟。
+甚至还能模仿蜡笔小新祝福大家新年快乐：
+光听可能还没什么感觉，咱再扒拉一下背后的源码，就有点意思了。
+文件里面找不到任何音频素材的引用链接，取而代之的是一行行记录着频率成分、量化系数、能量参数的代码。</p><p>比如刚刚那首单簧管圆舞曲的源码中，就有这么一行：
+&lt;cosine at=”9.536s” gainOffsetDb=”-20″ bins=”50:-9″/&gt;
+这里记录的是9.536秒处音频窗口的频率序号、量化系数及增益偏移。</p><p>类似的代码沿着时间轴排列起来，就构成了整段音乐的声学表征。
+也就是说，Qwen连声音本身长什么样，都给写进了代码里。
+把源码下载下来，直接用浏览器打开，就能听到经JavaScript解码重建出来的声音。
+在视觉生成上，Qwen这次也玩得相当细。</p><p>比如下面这张紫花与茶杯的照片，CodeImage直接用代码给复刻了一遍。
+仔细看看，花瓣上深浅不一的紫色、茶汤的色泽，甚至玻璃杯那种半透明的质感都有。
+而这些视觉细节，在代码里都有迹可循。
+扒拉一下源码就能发现，比如，物体的轮廓由&lt;path&gt;路径勾勒，颜色与光影的过渡由&lt;linearGradient&gt;渐变描述，玻璃的通透感则通过透明度来实现。</p><p>而且，不同物体及其组成部件，在代码里还有各自的分组。</p><p><a href="a25">上一页</a> <a href="a25-3">下一页</a></p></body></html>
