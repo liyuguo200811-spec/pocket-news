@@ -1,3 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>实测国行苹果 AI 正式版： 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>根据苹果今天公布的支持名单，首批可用的国行设备包括：
-名单里资历最老的产品，可以追溯到 2020 年那批初代自研芯片 Mac。换句话说，一台已经服役六年的 M1 MacBook Air，今天照样能用上最新的国行苹果 AI。</p><p>想要开启 Apple 智能，需先升级至对应的正式版系统，也就是版本号 27.3 后，前往设置中的「Apple 智能与 Siri」页面，确认设备语言与 Siri 语言均为简体中文（普通话-中国）。如果页面没有立刻刷新，退出重新进入即可看到并开启开关。</p><p>另外，升级前记得检查剩余存储空间。Apple 智能需要在本地部署端侧模型，官方要求至少预留 7 GB；更新完成后，系统会自动下载对应模型，具体耗时因设备而异。建议提前腾出空间，并在下载过程中保持 Wi-Fi 和电源连接。</p><p>与新一代 Siri AI 试图成为一个能理解需求、跨应用调度的智能助理不同，目前国行 Apple 智能的思路还是偏向传统的「AI +」：它没有一个统一的 AI 入口，而是将各项能力拆散，塞进了原本的系统功能和自带应用中。</p><p>首先是换上新界面的 Siri。
-唤醒时，iPhone 屏幕边缘会亮起一圈彩色光效，形成环绕式的「跑马灯」效果。交互上也支持语音和打字自由切换，不方便开口时，直接输入文字就能提问。</p><p><a href="a22">上一页</a> <a href="a22-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>国产超节点，“旗舰”来了！ 2</title></head><body><p><a href="/">返回</a></p><p>2/3</p><p>传统八卡服务器的高速互连域相对有限。当模型规模超出单台服务器的承载能力，大量数据就需要通过跨节点网络交换。模型规模越大、并行策略越复杂，通信瓶颈就越突出。
+这也是全球AI Infra巨头纷纷转向超节点架构的原因：通过Scale-Up高速互连，尽可能扩大高效协同计算的范围。</p><p>而中科曙光这次，直接将单柜一级全互连规模做到了192卡。
+这种架构的优势，在当下主流的MoE模型中尤为明显。
+MoE模型通过按需激活专家网络控制计算开销，但在大规模专家并行（EP）过程中，Token需要在不同加速卡之间频繁交换，对通信带宽和时延极为敏感。</p><p>更大的一级高速互连域，意味着更多专家可以部署在同一超节点内，减少跨节点通信开销，为模型并行策略提供更大的优化空间。
+另一个典型场景是P/D分离。
+大模型推理的预填充（Prefill）和解码（Decode）阶段，分别对计算能力和显存带宽有不同侧重。</p><p>分离部署能够提高资源利用效率，却也带来了大量KV Cache传输需求。
+通信跟不上，分离部署的收益就可能被抵消。
+scaleX192通过192卡一级全互连和55.3TB显存统一编址，可以在单个超节点内实现主流万亿级大模型的P/D分离一体化部署。</p><p>这对于频繁处理长上下文、反复调用模型的Agent而言，尤为关键。
+同场发布的scaleX96，也具备96卡一级全互连、27.65TB统一编址显存以及690TB/s聚合显存带宽。</p><p><a href="a22">上一页</a> <a href="a22-3">下一页</a></p></body></html>
