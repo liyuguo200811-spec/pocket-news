@@ -1,9 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>国产超节点，“旗舰”来了！ 2</title></head><body><p><a href="/">返回</a></p><p>2/3</p><p>传统八卡服务器的高速互连域相对有限。当模型规模超出单台服务器的承载能力，大量数据就需要通过跨节点网络交换。模型规模越大、并行策略越复杂，通信瓶颈就越突出。
-这也是全球AI Infra巨头纷纷转向超节点架构的原因：通过Scale-Up高速互连，尽可能扩大高效协同计算的范围。</p><p>而中科曙光这次，直接将单柜一级全互连规模做到了192卡。
-这种架构的优势，在当下主流的MoE模型中尤为明显。
-MoE模型通过按需激活专家网络控制计算开销，但在大规模专家并行（EP）过程中，Token需要在不同加速卡之间频繁交换，对通信带宽和时延极为敏感。</p><p>更大的一级高速互连域，意味着更多专家可以部署在同一超节点内，减少跨节点通信开销，为模型并行策略提供更大的优化空间。
-另一个典型场景是P/D分离。
-大模型推理的预填充（Prefill）和解码（Decode）阶段，分别对计算能力和显存带宽有不同侧重。</p><p>分离部署能够提高资源利用效率，却也带来了大量KV Cache传输需求。
-通信跟不上，分离部署的收益就可能被抵消。
-scaleX192通过192卡一级全互连和55.3TB显存统一编址，可以在单个超节点内实现主流万亿级大模型的P/D分离一体化部署。</p><p>这对于频繁处理长上下文、反复调用模型的Agent而言，尤为关键。
-同场发布的scaleX96，也具备96卡一级全互连、27.65TB统一编址显存以及690TB/s聚合显存带宽。</p><p><a href="a22">上一页</a> <a href="a22-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>花钱实测完谷歌Nano Ba 2</title></head><body><p><a href="/">返回</a></p><p>2/3</p><p>上面那张排满21道餐点、近百段价签的「麦岚坊早午餐菜单」，RabbitVis免写提示词一键拆出了122个独立图层。
+这21道菜各自抠成独立透明层，拖走哪一道，底下的桌面底纹自动补全；95段品名和价格全部变成可双击修改的真文字。</p><p>再来看Nano Banana 3，官方API两种模式全都撞上了天花板：
+如果说菜单还是平铺排版，换成元素层层叠压的「双11电商大促海报」，差异会更直观。
+RabbitVis稳定拆出50多个独立图层，拖走右上角热气球和右下角小恐龙，边缘干净利落，背后被遮挡的云层和礼盒自动补全。</p><p>△RabbitVis实测：双11大促海报稳定拆出50+独立图层，移走元素边缘干净、底层自动补全
+而Nano Banana 3导出的混合SVG，一拖动就露了馅：热气球边缘破碎，移走小恐龙后，原位直接留下一团黄色残影。
+△Google Nano Banana 3混合SVG实测：热气球边缘破碎，移走小恐龙原位留下黄色残影
+拆百层菜单算压力测试，改海报上的促销文案和价签，才是电商美工每天睁眼就要高频干的活。</p><p>换上一张带多档促销标题和立体货架的日常家电海报，这两家在实际改稿时的差距，直接拉开了。</p><p><a href="a22">上一页</a> <a href="a22-3">下一页</a></p></body></html>
