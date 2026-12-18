@@ -1,4 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>百曜科技亮出AI虚拟细胞“登 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>细胞不是静止的零件集合，而是一个持续变化的复杂系统。同样的基因，在不同类型、不同状态的细胞中，可能具有不同的表达和调控作用；同一种干预，也可能引发不同的细胞响应。
-因此，虚拟细胞不仅要识别细胞当前的状态，还要刻画细胞内部的分子关系，并预测这些关系在外部干预下如何变化。</p><p>近几年，这一方向快速升温。
-2023年发表于《Nature》的Geneformer展示了利用大规模单细胞数据训练基础模型、学习上下文相关基因网络表示的潜力。此后，scGPT、scFoundation、GeneCompass等模型相继出现，推动单细胞基础模型发展。</p><p>2025年，知名研究机构Arc Institute发布STATE模型，进一步探索不同细胞背景下的扰动响应预测。2026年，Google DeepMind、Isomorphic Labs、Meta等机构也开始共同投入预测生物学模型及多模态数据基础设施建设。</p><p>借用EDA的框架，通俗来看，可以把虚拟细胞的发展粗略理解为四层能力：
-总体而言，虚拟细胞正在从状态表征走向扰动响应预测。部分模型已经能够在特定数据和实验条件下预测基因或药物扰动后的表达变化，但对功能表型、跨细胞类型泛化、人体相关性和安全性的稳定预测仍处于早期阶段。</p><p><a href="a25-2">上一页</a> <a href="a25-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>推理成本不到7分钱！36B国 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>由此，擎羽提出了一个更进一步的问题。既然视觉语言模型已经能够理解物体之间的空间关系，它能否直接学会如何在三维空间中操作这些物体？
+这也是擎羽将Fi-1定义为Physical VLM（具身视觉语言模型）的原因。
+在同一个36B视觉语言主干上，Fi-1联合学习二维视觉定位与三维动作预测。</p><p>团队从策略输入中移除了机械臂的关节角和基座坐标系下的末端位姿，将不同机器人可以共享的操作经验，统一表达为指尖在三维空间中的运动。
+给定自然语言指令和一段相机画面，主干先在各个视角中定位预期接触点和沿途目标，再预测指尖的三维位移、姿态变化和夹爪开合。</p><p>双臂协作时，每只手的动作预测还会参考另一只手在画面中的目标位置。
+擎羽的闭环测试显示，即使不接入额外的连续轨迹模块，仅凭视觉语言主干直接预测的三维离散路点和夹爪指令，机器人就能完成操作。
+在扩展空抓恢复、滑脱重抓、推滑移位、铰链交互和双臂协同等技能时，团队采用接续训练配合多域回放与通用多模态保留机制，尽量保留原有能力。</p><p>依托通用多模态基座的演进，团队把精力集中在如何将视觉理解无损地转化为精准的三维动作，并让不同机器人在同一个模型中共享操作经验。
+这种视角源于团队早期的硬件基因。与纯软件背景的大模型团队或传统工业机器人厂商不同，擎羽的研发班底横跨硬件本体、底层控制、数据工程与大模型研究。</p><p><a href="a25-2">上一页</a> <a href="a25-4">下一页</a></p></body></html>
