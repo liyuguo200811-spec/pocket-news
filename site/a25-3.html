@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>清华数学系退学转码做3A，他 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>他判断未来的游戏制作会像短剧一样，等AI工具链成熟之后，大部分人可能只需要花几十万元，就能做出一款画质不错的完整单机游戏。届时，竞争很快会转向IP、渠道和流量分发。所以《时空低语》必须抢在AI工具链成熟之前建立自己的IP。</p><p>△濮冠楠在演讲｜受访者供图 与此同时，AI也正在帮濮冠楠做游戏。
-现在《时空低语》的研发团队只有20余人，其中11名都是美术，还有6名工程师，3名策划，其中主策是2025年从《影之刃零》过来的。
-之所以能够维持如此小的团队规模，一方面依靠外包，一方面依靠AI。</p><p>目前星辰无双的程序代码100%借助AI编写，按照濮冠楠的计划，团队接下来还会大规模地使用Tripo等AI工具制作素材和模型。
-除了制作能力和资金门槛逐渐在降低。濮冠楠说，现在做单机游戏和二十年前还有一个很大的区别，那就是游戏的竞争对手已经不只是游戏了。</p><p>「我要对抗的不是其他的游戏，我一定要对抗抖音。」
-在他的商业逻辑里，让玩家一口气把游戏玩完是最重要的。因为一个完整通关的玩家，在Steam或小黑盒上留下的评价，在他看来能够带来更有说服力的口碑和自然流量。
-所以这个游戏不能太长。</p><p>他说，如果是一款40个小时的游戏，玩家可能周五晚上玩了两个小时，周六出去和朋友吃了顿饭，回来刷了会儿抖音就再也不会玩它了。《时空低语》的游戏时长因此被控制在了10个小时左右，这10个小时，他要从字节手里抢过来。</p><p><a href="a25-2">上一页</a> <a href="a25-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>华为盘古重写三大核心算子！昇 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>DSA不同于传统注意力机制的逐个点积。它为了让模型尽量少算，思路是先从海量历史信息里把最重要的那批token挑出来，再只对这些重点做精细计算；
+把这两道计算分别封装起来，供模型反复调用，就有了两个算子：
+Indexer负责筛重点，SFA负责照着名单取数据、算注意力。</p><p>mHC则把大模型原本单一的信息残差通道拓宽成多条并行公路（比如盘古的4条），防止超深层网络训练崩掉，对应的就是mHC算子。
+可归根结底，大模型所有的计算，终究得靠这些算子在芯片上跑出来，新架构仍然需要算子层面的优化、配合。</p><p>比如，Indexer要扫遍全部历史候选，序列一拉长，筛选耗时就按长度平方暴涨（盘古长序列训练里，光这一步就吃掉整网两成以上时间）；
+SFA则要根据名单满显存抓零散数据，经常是算力省了、搬运却爆了；mHC一条路变四条且每层反复调用，直接让零碎的向量计算和数据搬运成倍增加。</p><p>而落到昇腾的卡上，矩阵单元Cube和向量单元Vector的结构特性，还会进一步放大这些问题。
+（注：在昇腾NPU里，Cube专门负责大块矩阵乘法，Vector则负责加权、排序、归一化这类零碎的向量计算。）
+一方面，在Atlas A3上，Cube的FP32算力是Vector的16倍，但大量新增的筛选、排序与归一化偏偏都分给了Vector；</p><p><a href="a25-2">上一页</a> <a href="a25-4">下一页</a></p></body></html>
