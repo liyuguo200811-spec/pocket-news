@@ -1,7 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>华为盘古重写三大核心算子！昇 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>DSA不同于传统注意力机制的逐个点积。它为了让模型尽量少算，思路是先从海量历史信息里把最重要的那批token挑出来，再只对这些重点做精细计算；
-把这两道计算分别封装起来，供模型反复调用，就有了两个算子：
-Indexer负责筛重点，SFA负责照着名单取数据、算注意力。</p><p>mHC则把大模型原本单一的信息残差通道拓宽成多条并行公路（比如盘古的4条），防止超深层网络训练崩掉，对应的就是mHC算子。
-可归根结底，大模型所有的计算，终究得靠这些算子在芯片上跑出来，新架构仍然需要算子层面的优化、配合。</p><p>比如，Indexer要扫遍全部历史候选，序列一拉长，筛选耗时就按长度平方暴涨（盘古长序列训练里，光这一步就吃掉整网两成以上时间）；
-SFA则要根据名单满显存抓零散数据，经常是算力省了、搬运却爆了；mHC一条路变四条且每层反复调用，直接让零碎的向量计算和数据搬运成倍增加。</p><p>而落到昇腾的卡上，矩阵单元Cube和向量单元Vector的结构特性，还会进一步放大这些问题。
-（注：在昇腾NPU里，Cube专门负责大块矩阵乘法，Vector则负责加权、排序、归一化这类零碎的向量计算。）
-一方面，在Atlas A3上，Cube的FP32算力是Vector的16倍，但大量新增的筛选、排序与归一化偏偏都分给了Vector；</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>参数砍半能力反升！紫东太初开 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>有一说一，用代码指挥机器人也是现在业内主流的探索方向。
+从操作电脑的Computer Use Agent，到操控机器人的Robot Use Agent，智能体的程序指令控制逐步向物理世界延伸。
+比如PyRUA-Coder 1.0-27B会用Python编排连续动作，SenseNova-RoboRSI-27B将VLA与代码控制相结合，还有一些团队则围绕Hexashell等执行环境探索智能体交互。</p><p>紫东太初则展现出更具前瞻性的技术布局，直接把这套能力压缩进了4B的VLM中。
+为此，在架构底座上，它采用C-RADIOv4-H视觉编码器捕捉图像与相邻帧的短时运动信息，配合Pixel Shuffle将视觉Token四倍压缩后送入4B认知决策解码器。</p><p>这样既能保障高动态感知，又兼顾推理效率双赢。
+遇到复杂任务时，模型也不再将动作以文本原语的形式逐个token输出，而是将空间推理结果、动作规划与原子级技能调用整合为可执行代码。
+接着模型一次生成就能驱动一连串动作，并结合Harness执行框架实时比对视觉反馈：
+有问题的代码逻辑当场就给解决，整个闭环执行过程严丝合缝。</p><p>这样以「代码驱动」的策略，可以极大解放小模型的执行力。
+比如在RoboTwin仿真中，模型曾连续四次调用机器人本体抓取玩具车，但均以失败告终。</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>
