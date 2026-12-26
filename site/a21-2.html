@@ -1,4 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>腾讯云联合MiniMax完成 2</title></head><body><p><a href="/">返回</a></p><p>2/3</p><p>为此，腾讯云对旗下智能体运行环境产品Agent Runtime进行了底层改造，通过并行无锁调度、轻量化网络架构和弹性块存储等技术，消除了大规模并发时的资源排队与延迟瓶颈。目前，Agent Runtime已实现60毫秒启动；</p><p>即便在不同任务需要加载不同“镜像”的情况下，每分钟仍可创建16万个沙箱。
-除了大规模并发创建，模型研发团队对沙箱的使用方式也在发生变化。
-今年3月，腾讯云在介绍双方初次合作成果时，曾用“环境秒开、用完即删”概括沙箱的特点。</p><p>到了M4研发阶段，团队还需要将任务执行到一半时的环境状态保存下来。以一项包含上百步操作的任务为例，如果研究人员希望模型从第80步开始尝试其他解法，借助腾讯云的“快照分叉”功能，可以直接将第79步结束时保存的环境复制出多份，让模型同时探索不同路径，无需重复执行前79步。</p><p>另一项改造则涉及实验环境的管理成本。随着大模型训练从编写代码逐步扩展到操作浏览器、电脑和手机，研发团队需要维护的任务环境越来越多；与此同时，负责驱动模型调用工具、执行任务的“智能体执行框架（Harness）”也在频繁迭代。</p><p>两者相互组合，导致需要维护的镜像数量成倍增加。
-为此，腾讯云将任务环境与Harness拆分，支持两类镜像独立构建，并在运行时按需组合。原本需要维护的M×N份镜像，由此减少至M+N份。</p><p><a href="a21">上一页</a> <a href="a21-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>千次才5元！DeepSeek 2</title></head><body><p><a href="/">返回</a></p><p>2/3</p><p>虽说最近OpenAI的Skydive看得人头晕目眩，但咱DeepSeek在Computer Use这件事上，绝对是稳扎稳打，一步一个脚印。
+具体来看这次更新文档，还有几个值得注意的小细节。
+首先，圈选搜图的同时，还能附加文字要求。</p><p>开发者只需要传入一张图片，再给出四个相对坐标，就能指定图片中需要搜索的区域。
+在此基础上，还可以加上一句搜索指令。
+比如官方给出的例子，就是框选图片中的一块区域，再配上一句「同风格海报」。
+其次，搜出来的东西，DeepSeek给人和模型各准备了一份。</p><p>给人看的，有原图、缩略图，以及100～200字的短摘要。
+给模型看的，则有600～800字的长摘要，还附带网页权威度、搜索结果相关性等评分。
+甚至只要打开一个参数（need_content），DeepSeek就能把来源网页里的文字和图片，按照原有顺序打包返回，直接交给模型阅读。</p><p>也就是说，Agent搜到一个长得差不多的零件之后，还能顺着网页里的图文信息，核对型号、尺寸、规格，看看究竟是不是自己要找的那一个。
+最后，说到这次开放的局部搜图能力，让Agent在操作电脑时，也可以直接针对屏幕上看到的某个物体发起联网检索。</p><p>而把时间线往前拉三个半月，你会发现，DeepSeek这几次更新，其实都在围绕着一件事做文章。</p><p><a href="a21">上一页</a> <a href="a21-3">下一页</a></p></body></html>
