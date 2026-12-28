@@ -1,4 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>99 元，给新的一年留一点惊 4</title></head><body><p><a href="/">返回</a></p><p>4/4</p><p>随弹吉他及麦克风为额外赠送的盲盒彩蛋，共一份，不影响上述四款产品的数量及分配概率。
-本次活动采用统一发货的方式，所有盲盒将在活动结束后统一安排发出。如果 400 份盲盒提前售罄，我们也会相应提前发货。
-如果你打算把这份盲盒直接寄给朋友，也记得提醒对方，收到快递后留意一下包裹里有没有额外的少数派月度会员卡。</p><p>彩蛋的领取期限从包裹签收后算起，请在 7 个工作日内凭卡联系少数派商城客服领取。
-由于盲盒商品具有随机性，我们会在每次下单前向你说明相关退换货规则。经你主动确认后，盲盒下单并签收原则上不支持仅因不喜欢收到的款式、抽到重复商品等原因申请七日无理由退货。</p><p>当然，如果拆开后发现商品在运输途中受损，或是存在功能故障、无法正常使用等情况，拆封并不会影响你享有的质量售后权益。请直接联系我们，我们会协助核实，并根据实际情况依法提供退货、换货或维修服务。</p><p><a href="a29-3">上一页</a> <a href="a28">上一篇</a> <a href="a30">下一篇</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>一日一技 | 用 Bette 4</title></head><body><p><a href="/">返回</a></p><p>4/6</p><p>选中 MBA 原有的三个本地手势（3 Finger Click、3 Finger Swipe Left、3 Finger Swipe Right），在 Trigger Conditions 中统一加上：
+active_app_bundle_identifier != "com.apple.universalcontrol" 意思是：只要光标不在另一台 Mac 上，才执行本地动作。</p><p>新建对应的三条跨屏手势，Trigger Conditions 统一设为互斥条件：
+active_app_bundle_identifier == "com.apple.universalcontrol" 动作全部选 Execute Shell Script / Task（Launch Path 填 /bin/bash，Parameters 填 -c）。</p><p>假设 Mac Mini 的局域网 IP 是 xxx.000.00，脚本如下：
+3 Finger Tap（关闭标签页）：
+/usr/bin/curl --noproxy '*' -sS --max-time 2 "http://xxx.000.00/trigger_named/?trigger_name=close_tab&amp;shared_secret=btt123" &gt;/dev/null 2&gt;&amp;1 &amp; 3 Finger Swipe Left：</p><p><a href="a29-3">上一页</a> <a href="a29-5">下一页</a></p></body></html>
