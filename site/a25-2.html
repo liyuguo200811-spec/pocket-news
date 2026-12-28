@@ -1,13 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>模幻2026，鹈鹕只用一年从 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>每个月一百多块钱的基础订阅费，再往上动辄上千甚至大几千块钱的Pro 套餐，以及昨天OpenAI刚刚亮相、普通用户暂时还摸不着的GPT-Ada。
-哥们的月薪，已经跟不上哥们的创作欲了。
-毫无疑问，站在2026年的尾巴上回头看，AI创作已经正式进入了许愿阶段。</p><p>年初Seedance 2.0刷屏的时候，大家都还在琢磨怎么搞额度，研究skill。
-最近，我刷抖音，发现大家直接把那个GPT-6.3 Astra的努力程度开到最大，然后开启“坚持不懈”模式。
-直接：我发现最近奔驰广告的那个宣传片很火啊，你直接帮我复刻一个。</p><p>（核心思路就是从自然界里找三叉星辉）
-再直接：我想要一个xx手机品牌的广告，你去给我参考一下苹果风格。
-后面基本上就是“迈巴赫小曲”一放，GPT立马给你做一个复刻的GPT、Gemini，或者什么国产手机的同款广告。
-如果你想更快，还能直接点那个小闪电。</p><p>不仅如此，这种许愿编程也让不少人，直接给自己的家乡排起了宣传片，就那种PPT卡点的感觉。
-还有就是前两天刷屏的，数字生命卡兹克用GPT-6.3 Astra复原的圆明园。
-更多的例子，大家都能刷到了，也不赘述了。
-说这么多啥意思呢？</p><p>就是过去几年，我们玩AI很大一部分乐趣来自复刻。
-看到别人做了一个很酷的东西，赶紧去评论区蹲个教程，看看自己能不能也整一个。
-老师老师，蹲顿提示词。</p><p><a href="a25">上一页</a> <a href="a25-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>237行纯代码干翻神经网络！ 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>在几乎所有AI研究者都认为「复杂视觉与决策任务只能用神经网络解决」的今天，纯代码策略还有价值吗？
+翁家翌最新发表的博文《Beating Neural Nets with Code》，给出了令人意外的测试结果。
+在核心的视觉分类任务上，翁家翌要求GPT-6.3 Astra，从零开始编写一个ImageNet分类器。</p><p>翁家翌给模型设定了严苛的「紧箍咒」，从头到尾不能使用神经网络、预训练特征或梯度下降。
+于是，模型选择用Fisher向量提取图像特征，再结合岭回归（Ridge Regression）直接求解分类权重。
+在ImageNet-1K的官方50000张验证集上，GPT-6.3 Astra生成的纯代码程序跑出了66.0%的Top-1准确率与83.9%的Top-5准确率。</p><p>这不仅正面击败了当年开启深度学习时代、准确率为56.5%的经典模型AlexNet，距离ResNet-18（69.8%）也仅差不到4个百分点。
+它的整个推理程序仅有237行Python代码，部署权重仅62.18 MiB，甚至在H200上测试的单图推理耗时（P95为20.77 ms）也与ResNet-18（20.98 ms）相当。</p><p>更有趣的是，6.3 Astra还自己写了一套「交叉复查」机制。</p><p><a href="a25">上一页</a> <a href="a25-3">下一页</a></p></body></html>

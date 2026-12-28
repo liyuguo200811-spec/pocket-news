@@ -1,12 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>模幻2026，鹈鹕只用一年从 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>但到了今年，技术的成熟度终于给了我们足够大的自由度，去做一些自己真正想做的东西。
-就像我已经看到不少什么五条悟老师战胜宿傩，自来也再战佩恩的视频了。
-说实话，质量和创意都相当不错。
-而且我想，如果是折腾过ComfyUI的朋友，可能更有感触。</p><p>如果是从2023年、2024年那波AI绘画热潮一路玩过来的，应该还记得当年是怎么搞创作的。
-满世界找checkpoint、下LoRA，研究采样器、调参数，再打开ComfyUI，对着一屏幕密密麻麻的连线，搭建自己的workflow。</p><p>好不容易从社区down下的一套工作流，打开一看，直接报错。
-后来，文生视频、图生视频模型逐渐成熟，我们可以用自然语言和参考图控制画面了。
-但想做一条完整的视频，往往还得在好几个平台之间来回倒腾。
-用一个模型写脚本，一个模型出分镜图，再把图片丢给视频模型，最后进剪辑软件收拾残局。</p><p>再后来，大家开始分享Agent、插件和Skills，把自己积攒下来的经验打包好，交给别人复用。
-再往后，就是最近的许愿式创作。
-这里面其实发生了一件挺震撼的事。
-以前我们以为AI做视频，靠的是专门的视频生成模型。
-结果今天，不少让人直呼卧槽的AI视频，背后其实是AI自己在写代码、调专业软件、搭场景渲染。</p><p>比如OpenAI的GPT-6.3 Astra宣传片，制作中就用到Python和 Blender。</p><p><a href="a25-2">上一页</a> <a href="a25-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>237行纯代码干翻神经网络！ 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>以识别「波斯猫」为例：当程序把波斯猫放进Top-25候选后，并不会直接定案，而是盖住它自己的分数，转头去看另外512个关联类别的得分。
+而在训练集里，和波斯猫平均分最接近的前四个类别，居然是安哥拉兔、博美、京巴和仓鼠，排到第五名才是波斯猫。</p><p>这套逻辑的巧妙之处在于：如果真波斯猫在程序眼里往往「既像兔子又像博美」，而以往的误报只是「单像兔子」，那么下次遇到两项分数同时偏高，程序就给波斯猫加分；如果只有兔子分数高，就给它扣分。
+也就是说，GPT-6.3 Astra写的只是「怎么复查」，认波斯猫先看看它像不像安哥拉兔和博美，则是纯代码自己从ImageNet数据里学出来的。</p><p>不过，纯代码策略也并非在所有视觉任务上都实现了碾压。
+为了验证这套Fisher向量+岭回归的方法会不会只在ImageNet上「特化」，翁家翌还专门将其与从零训练的卷积神经网络（CNN）在另外4个计算机视觉任务上进行了同台对决。</p><p>结果在这4项任务中，纯代码均略逊于CNN：
+除了视觉任务，在连续物理控制与强化学习基准上，纯代码策略的表现如何？
+翁家翌让GPT-6.3 Astra挑战EnvPool 1.4.0收录的104款Atari游戏以及11项MuJoCo物理仿真任务。</p><p>在Atari经典的57款游戏中，纯代码策略用平均分对决半年前的最高分，战绩高达53胜2平2负。</p><p><a href="a25-2">上一页</a> <a href="a25-4">下一页</a></p></body></html>

@@ -1,6 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>237行纯代码干翻神经网络！ 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>以识别「波斯猫」为例：当程序把波斯猫放进Top-25候选后，并不会直接定案，而是盖住它自己的分数，转头去看另外512个关联类别的得分。
-而在训练集里，和波斯猫平均分最接近的前四个类别，居然是安哥拉兔、博美、京巴和仓鼠，排到第五名才是波斯猫。</p><p>这套逻辑的巧妙之处在于：如果真波斯猫在程序眼里往往「既像兔子又像博美」，而以往的误报只是「单像兔子」，那么下次遇到两项分数同时偏高，程序就给波斯猫加分；如果只有兔子分数高，就给它扣分。
-也就是说，GPT-6.3 Astra写的只是「怎么复查」，认波斯猫先看看它像不像安哥拉兔和博美，则是纯代码自己从ImageNet数据里学出来的。</p><p>不过，纯代码策略也并非在所有视觉任务上都实现了碾压。
-为了验证这套Fisher向量+岭回归的方法会不会只在ImageNet上「特化」，翁家翌还专门将其与从零训练的卷积神经网络（CNN）在另外4个计算机视觉任务上进行了同台对决。</p><p>结果在这4项任务中，纯代码均略逊于CNN：
-除了视觉任务，在连续物理控制与强化学习基准上，纯代码策略的表现如何？
-翁家翌让GPT-6.3 Astra挑战EnvPool 1.4.0收录的104款Atari游戏以及11项MuJoCo物理仿真任务。</p><p>在Atari经典的57款游戏中，纯代码策略用平均分对决半年前的最高分，战绩高达53胜2平2负。</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>原来OpenAI找到了数学猜 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>早在OpenAI公布这批成果的5天前，Anthropic数学家Levent Alpöge就已经宣布，自己和一位暂未透露姓名的同事，在大量使用Claude的情况下，取得了一系列数学突破。
+其中赫然包括abc猜想、Vojta猜想、扩展黎曼猜想……
+而且可能连解题思路都撞了。</p><p>12月13日，在OpenAI公布自己的证明后，Alpöge又在社交平台上透露了一个关键词：
+Strassen。
+这位德国数学家，正是快速矩阵乘法算法的开创者。而他提出的张量渐近谱理论，也恰好是OpenAI这套张量几何的数学基础。</p><p>abc猜想研究的是整数加法与质因数之间的关系；Schanuel猜想关心的是指数运算与数字之间的代数关系，牵扯到和这两个数学界的老熟人；黎曼猜想则关乎素数在自然数中究竟如何分布……
+而张量最初研究的问题，仅仅是怎么让两个矩阵乘得更快。</p><p>到底是怎么扯上关系的？
+要搞明白这件事，得从头从张量（Tensor）说起。
+在选定坐标后，一个数字可以看作零阶张量，一串数字组成的向量是一阶张量，一张矩阵是二阶张量，把一张张矩阵摞起来就得到了三阶张量。</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>
