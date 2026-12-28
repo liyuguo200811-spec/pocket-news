@@ -1,8 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>暴论！Claude Code 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>Boris Cherny：两边都信，Anthropic本身就筛选认同这个方向的人。
-只不过我们做的代码类型差别很大。
-就现在这版Claude Code产品而言，已经可以自动化大部分产品开发与维护工作；平台这边也在逼近这个水平，但分布式系统本身要复杂得多。</p><p>Lex Fridman：之前有说法称Claude写了Claude Code大约90%的代码，现在这个比例是多少？哪些部分还需要人类亲自上手？
-Boris Cherny：其实已经100%快一年了。
-之前说90%，只是因为我们还在试图搞清楚最后那10%到底该怎么准确归因。</p><p>转折点发生在2025年底Opus 4.5发布的时候。当时我甚至算是个滞后者，还在用IDE手调最后10%的代码，因为我在乎代码的美感。
-直到有一天我突然意识到，自己已经一个月没打开过IDE了——因为Claude写出来的代码已经和我写的一样好。</p><p>到了今年2月左右，它写的几乎任何代码，都已经比我亲手写的更好了。
-Lex Fridman：作为写TypeScript的工程师，亲手放弃写代码这种创作形式，是什么感受？
-Boris Cherny：很多程序员都会有这种对代码美感的执念，我也不例外。</p><p>在Claude之前，我很多晚上都在脑子里琢磨问题，调试程序、反复重写代码只为让它更优雅，代码一直是我的自我表达。</p><p><a href="a21">上一页</a> <a href="a21-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>openJiuwen Jiu 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>△图2 TwinRouterBench官网榜单（2026-12-22截图）：JiuwenRouterV3以80%解决率、17.799美元总费用排名第一，账单含12美元未解罚金共29.799美元；Best Overall、Best Budget、Best Value三项均由其获得。</p><p>两项评测的设定不同，但指向同一个问题：在保持质量不下降的前提下，如何降低开销？
+一句话概括JiuwenRouter的思路：路由不是替任务挑选“最强”的模型，而是在每一道题、每一个步骤上，判断多花的钱能否换回足够多的质量。</p><p>把预算花在需要它的地方，剩下的交给成本更低的模型。
+LLMRouterBench是由上海人工智能实验室推出的面向LLM模型路由的大规模基准与统一评测框架，其中性能与成本榜是一个离线回放基准：
+汇总13个候选模型在AIME、LiveMathBench、GPQA、HLE、LiveCodeBench、MMLU-Pro、SWE-bench、SimpleQA、τ²、ArenaHard共10个数据集上的逐题得分与费用记录，每轮3,738题，5个随机种子取平均。</p><p>路由器只能看到题面文本和可用模型列表，为每道题选定一个模型。
+质量指标为任务平均分，费用为每轮评测费用；
+榜单其他路由方法各取质量最高的配置，单模型取13个候选中的最高分。按质量由高到低排列。</p><p><a href="a21">上一页</a> <a href="a21-3">下一页</a></p></body></html>

@@ -1,6 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>237行纯代码干翻神经网络！ 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>以识别「波斯猫」为例：当程序把波斯猫放进Top-25候选后，并不会直接定案，而是盖住它自己的分数，转头去看另外512个关联类别的得分。
-而在训练集里，和波斯猫平均分最接近的前四个类别，居然是安哥拉兔、博美、京巴和仓鼠，排到第五名才是波斯猫。</p><p>这套逻辑的巧妙之处在于：如果真波斯猫在程序眼里往往「既像兔子又像博美」，而以往的误报只是「单像兔子」，那么下次遇到两项分数同时偏高，程序就给波斯猫加分；如果只有兔子分数高，就给它扣分。
-也就是说，GPT-6.3 Astra写的只是「怎么复查」，认波斯猫先看看它像不像安哥拉兔和博美，则是纯代码自己从ImageNet数据里学出来的。</p><p>不过，纯代码策略也并非在所有视觉任务上都实现了碾压。
-为了验证这套Fisher向量+岭回归的方法会不会只在ImageNet上「特化」，翁家翌还专门将其与从零训练的卷积神经网络（CNN）在另外4个计算机视觉任务上进行了同台对决。</p><p>结果在这4项任务中，纯代码均略逊于CNN：
-除了视觉任务，在连续物理控制与强化学习基准上，纯代码策略的表现如何？
-翁家翌让GPT-6.3 Astra挑战EnvPool 1.4.0收录的104款Atari游戏以及11项MuJoCo物理仿真任务。</p><p>在Atari经典的57款游戏中，纯代码策略用平均分对决半年前的最高分，战绩高达53胜2平2负。</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>MiniMax公开AI管家B 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>第一步，由本地代码检查目标文件是否存在、结构是否完整、有没有未完成的占位符等，这一步无需消耗Token。
+第二步，由协调模型对照用户的原始需求，检查实际交付物。复杂任务还可以交给独立的只读Agent复核。
+没达标，就静默打回原任务返工，改完再回Inbox复验。</p><p>所有面向用户的消息则统一经过Outbox（发件箱），根据重要程度分级处理。
+普通进展只保留在桌面对话中，只有确实需要人拍板、授权，或者成果已经通过验收时，才会主动推送。
+等队列清空、没有新事件时，协调模型就会直接休眠（0 Token）。</p><p>值得一提的是，ShiJie也特别澄清了一个关于Always-On（常驻在线）的常见误解。
+真正需要持续在线的是上下文窗口之外的事件队列和持久状态账本，大模型本身无需24小时不停推理。
+除了架构以外，在文章中，ShiJie还分享了几个Bunny在实际迭代过程中的细节。</p><p>首先，为了避免任务在多轮转述中丢失关键信息，Bunny直接在代码层面限制了派单层级。
+主对话可以派发任务，但任务会话不能再往下派。
+而且，执行Agent收到的第一条消息中，用户的原话、约束条件和事项简报，都由代码直接拼入，避免协调模型在概括需求时漏掉关键要求。</p><p>其次，Agent之间的「对抗生成」也需要避免矫枉过正。
+团队曾尝试在复核提示词里写死「必须挑出一处错误」，结果一次批量测试中，8道原本做对的题，硬生生被改坏了7道。</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>

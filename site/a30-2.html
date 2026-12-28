@@ -1,3 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>都在劝你「睡大觉」等更强的  2</title></head><body><p><a href="/">返回</a></p><p>2/6</p><p>不过，作为一名在大学里教书的老师，看到身边不少人倾向这套说法，我心里反倒有些替正处在求学或起步阶段的你担忧。假如你在遇到难啃的代码、读不进去的文献，或者做到一半卡壳的课题时，也顺着这个思路想，觉得不如先歇会儿，等以后模型再升一级就能轻松解决，那可就麻烦了。</p><p>每想到这一层，我心里总会多转一个念头：这套听着挺通透的道理，放在刚刚起步的年轻人身上，是不是漏掉了一个最要紧的前提？
-你不妨先想一个最简单的问题。假如你今天真的听劝去「睡大觉」了，等半年后一觉醒来，更强大的模型确实如约而至。</p><p>可到那一天，面对同样能用上新模型的同龄人，你凭什么能比别人用得更好呢？
-你不妨先顺着「大睡理论」的账本往下算一步。这套说法最诱人的地方在于算了一笔省力账：既然现在费很大劲才能做出来的东西，过几个月等模型升级了就能轻松搞定，那眼下动手显然不划算，不如先睡过去。</p><p>顺着这个逻辑再往前推一层，就会撞上一个绕不开的死循环。假设你今天躺下，睡了两个月或者六个月，终于等到更强的模型发布了。你揉揉眼睛准备起床干活，可这时候旁边有人拍拍你的肩膀说：别急呀，假如照这个势头再过两个月又会出更厉害的模型，你现在动手，两个月后看照样是白费力气。</p><p>如果「以后模型更强、所以现在别干」的理由今天成立，那么两个月后、六个月后、两年后你醒过来的每一天，这个理由都同样成立。照这么严格推演下去，你这辈子就永远不该醒过来。</p><p><a href="a30">上一页</a> <a href="a30-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>一日一技 | 用 Bette 2</title></head><body><p><a href="/">返回</a></p><p>2/6</p><p>[MBA 触控板手势] │ ├─ 光标在 MBA 本地 ──→ 直接执行本地快捷键（⌘ W / ⌘ ⇥） │ └─ 光标已跨屏（前台变为 universalcontrol） │ ▼ 通过局域网发 HTTP 请求（curl） [Mac Mini 的 BTT] ──→ 激活光标下窗口 ──→ 本地执行快捷键 核心判断依据是 macOS 的一个特性：只要光标通过通用控制滑到另一台 Mac 上，主控端的前台进程就会自动变成 com.apple.universalcontrol。</p><p>利用这个状态，就能把两台设备的控制权彻底隔离开，互不误触。
+被控端只做两件事：打开本地监听开关，准备好要执行的动作。
+打开 Mac Mini 的 BTT Settings → Web Server：
+勾选启用 Webserver。</p><p>端口填 12345，监听地址填 0.0.0.0（允许局域网设备访问）。
+Shared Secret 填一个自定义密码。
+进入 Mac Mini 的 Automations &amp; Named &amp; Other Triggers，新建三个 Named Trigger。</p><p>为了让快捷键精准落在光标指向的窗口上，每个 Trigger 都按顺序配置这三步动作：
+Activate/Bring to Front Window Under Cursor（先激活光标下的窗口）</p><p><a href="a30">上一页</a> <a href="a30-3">下一页</a></p></body></html>
