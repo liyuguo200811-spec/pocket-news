@@ -1,10 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>MiniMax公开AI管家B 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>第一步，由本地代码检查目标文件是否存在、结构是否完整、有没有未完成的占位符等，这一步无需消耗Token。
-第二步，由协调模型对照用户的原始需求，检查实际交付物。复杂任务还可以交给独立的只读Agent复核。
-没达标，就静默打回原任务返工，改完再回Inbox复验。</p><p>所有面向用户的消息则统一经过Outbox（发件箱），根据重要程度分级处理。
-普通进展只保留在桌面对话中，只有确实需要人拍板、授权，或者成果已经通过验收时，才会主动推送。
-等队列清空、没有新事件时，协调模型就会直接休眠（0 Token）。</p><p>值得一提的是，ShiJie也特别澄清了一个关于Always-On（常驻在线）的常见误解。
-真正需要持续在线的是上下文窗口之外的事件队列和持久状态账本，大模型本身无需24小时不停推理。
-除了架构以外，在文章中，ShiJie还分享了几个Bunny在实际迭代过程中的细节。</p><p>首先，为了避免任务在多轮转述中丢失关键信息，Bunny直接在代码层面限制了派单层级。
-主对话可以派发任务，但任务会话不能再往下派。
-而且，执行Agent收到的第一条消息中，用户的原话、约束条件和事项简报，都由代码直接拼入，避免协调模型在概括需求时漏掉关键要求。</p><p>其次，Agent之间的「对抗生成」也需要避免矫枉过正。
-团队曾尝试在复核提示词里写死「必须挑出一处错误」，结果一次批量测试中，8道原本做对的题，硬生生被改坏了7道。</p><p><a href="a25-2">上一页</a> <a href="a25-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>深度 deepin 27 系 3</title></head><body><p><a href="/">返回</a></p><p>3/5</p><p>针对 Agent 执行任务时可能占用鼠标、键盘和桌面的问题，deepin 提出了“双子空间”机制。用户可以在正常桌面空间继续工作，小 U 同学则在独立的智行空间中并行操作浏览器和桌面软件，两者的窗口和会话相互隔离。Agent 执行产生的文件修改会先保存在隔离层，用户可以通过侧边窗口查看进度，在需要验证码或人工调整时接管操作。</p><p>任务完成后，系统生成变更清单，用户确认后才会将修改写入真实环境，不满意则可以丢弃相关改动。此外，Agent OS 还计划加入主动预办能力，按照感知、预判、计划、准备、择机、确认的流程，提前准备文件处理、会议组织、任务跟进和系统维护等工作。</p><p>例如，文件到达后提前提取要点和标签，会议结束后准备纪要草稿及任务信息。</p><p><a href="a25-2">上一页</a> <a href="a25-4">下一页</a></p></body></html>

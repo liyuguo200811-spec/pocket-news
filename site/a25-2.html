@@ -1,10 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>MiniMax公开AI管家B 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>MiniMax Bunny是MiniMax在今年12月6日OpenDay上发布的一款内置于MiniMax Code的AI工作管家。
-为了把多个项目统一收进同一条长期主对话里，它直接拿掉了「新建对话」按钮。
-根据产品文档，Bunny可以自行判断需求归到哪个项目、下一步派给谁、以及这次交付算不算完成工作。</p><p>当操作涉及代码合并、对外发送消息、部署等高风险操作，则默认停下来等用户授权。
-这么一来，多Agent协作中很大一部分决策摩擦，就留在了Harness（Agent运行框架）里。
-△MiniMax Bunny全局架构，图源ShiJie Xie
-从ShiJie分享的架构图来看，Bunny采用了一套事件驱动（Event-driven）架构。</p><p>用户消息、定时任务和外部通知统一写入Inbox（收件箱），系统对事件进行排序、合并，再由调度器唤醒对应的会话。
-调度遵循一个基本原则，同一会话内串行，不同会话间并行。
-其中，主对话和任务会话虽然共用MiniMax Code的Agent引擎，但能调用的工具有所不同。</p><p>据MiniMax统计，在多任务委派场景下，两者的Token消耗占比约为1∶9。
-而到了关键的「Agent管Agent环节」，任务会话执行完毕后，结果会先回到左侧的Inbox，再次唤醒主对话进行验收。
-具体来说，Bunny将验收分成了两步。</p><p><a href="a25">上一页</a> <a href="a25-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>深度 deepin 27 系 2</title></head><body><p><a href="/">返回</a></p><p>2/5</p><p>deepin 将 Agent OS 定义为操作系统内部专门服务 Agent 的一层系统能力，采用控制面与执行面分离的架构。控制面负责身份识别、权限授权、任务调度和审计记录，不直接执行具体操作；执行面则负责文件处理、进程调用、网络访问和模型调用，并在授权范围内完成任务。</p><p>具体执行流程为控制面下发任务和授权，执行面在沙箱环境中运行，最后将执行证据写入任务账本。IT之家注意到，其授权采用限时、限范围的机制，明确 Agent 可以执行的操作及可访问目录，避免其在任务过程中自行扩大权限。在系统上下文方面，Agent OS 计划原生整合用户交互、桌面情境、个人数据与系统应用、系统运行状态等信息，并支持在授权后接入外部工作情境，减少用户反复提供背景信息的操作。</p><p><a href="a25">上一页</a> <a href="a25-3">下一页</a></p></body></html>
