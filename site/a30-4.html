@@ -1,5 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>一日一技 | 用 Bette 4</title></head><body><p><a href="/">返回</a></p><p>4/6</p><p>选中 MBA 原有的三个本地手势（3 Finger Click、3 Finger Swipe Left、3 Finger Swipe Right），在 Trigger Conditions 中统一加上：
-active_app_bundle_identifier != "com.apple.universalcontrol" 意思是：只要光标不在另一台 Mac 上，才执行本地动作。</p><p>新建对应的三条跨屏手势，Trigger Conditions 统一设为互斥条件：
-active_app_bundle_identifier == "com.apple.universalcontrol" 动作全部选 Execute Shell Script / Task（Launch Path 填 /bin/bash，Parameters 填 -c）。</p><p>假设 Mac Mini 的局域网 IP 是 xxx.000.00，脚本如下：
-3 Finger Tap（关闭标签页）：
-/usr/bin/curl --noproxy '*' -sS --max-time 2 "http://xxx.000.00/trigger_named/?trigger_name=close_tab&amp;shared_secret=btt123" &gt;/dev/null 2&gt;&amp;1 &amp; 3 Finger Swipe Left：</p><p><a href="a30-3">上一页</a> <a href="a30-5">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>教育的新目标，绝不是换套题来 4</title></head><body><p><a href="/">返回</a></p><p>4/6</p><p>何苦相互为难？此刻正是数十年来未有之大变局。
+往常的行业起落、经济低谷，尚属周期中或局部里的麻烦，咬牙苦熬，放得眼光长远，找准新专业、多念个学位，英雄终究不埋没。
+其一：一切如常。
+倒不是人人真觉得天下太平，怎奈见不到新出路，且先往旧途径里挤一挤。</p><p>仍可看到，无数大学生照旧专注于图书馆占位、考教资、考编制，更多高中生家长照旧在揣摩高考和志愿填报，小学生家长照样在打听小升初的「提前招」和「分班考」。
+其二：承认时局已变，却只求做个裱糊匠。
+无非是头痛医头。学生用AI写作业、写论文，学校就用软件来测AI。</p><p>既然AI率成了指标，降AI率的生意，自然兴隆。
+技术手段无效，亦可回退到更传统的方法：从考查论文，改回传统手写答卷，加州大学伯克利分校，考试用的手写答题本，这两年销量上涨了八成。
+电影学的教授直接在考场里发剪刀和胶水棒，让学生自己剪剧照、贴到本子上去写影评。</p><p>2026年5月，普林斯顿持续了133年的无监考「荣誉守则」寿终正寝，考场里又出现了监考老师。
+前文引用的知乎回答中，那位在英国教计算机的老师也说：
+AI 越先进，大学的考核方式就应该越复古。……一张桌子，一把椅子，一张试卷，一支笔，再加上一个监考老师。</p><p>好了，开始吧，让我看看你这个碳基生物到底有几斤几两。</p><p><a href="a30-3">上一页</a> <a href="a30-5">下一页</a></p></body></html>

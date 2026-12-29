@@ -1,8 +1,12 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>openJiuwen Jiu 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>按榜单公开数据，14档配置全部落在成本—质量帕累托前沿上，榜单估算的帕累托距离约为0.000，即每一档都不能被成本更低且得分不低的方案替代。
-△图3横轴为每轮评测费用，纵轴为任务平均分，越靠左上越优。蓝色实线为JiuwenRouter的14档配置，橙色为最强单模型基准，虚线为基准分数线；</p><p>灰点是榜单其他路由方法与13个单模型候选。蓝线在基准线之上全部位于帕累托前沿。
-平均分刻画的是模型的整体水平，无法说明它在每一道题上是否都应被选用。
-有些题最强单模型明显优于其余候选；有些题各候选的成功率接近，选用成本更低的模型也能得到相近的结果。</p><p>任务级路由能够超过最强单模型，正是利用了这种逐题比较后产生的选择空间。
-训练阶段，JiuwenRouter对同一道题计算每个模型的相对优势，即该模型得分减去这道题上所有可用模型的平均分。
-所有模型都能答对的题，各模型的相对优势都接近零；</p><p>只有在部分模型答对、部分模型答错的题上，相对优势才会体现模型之间的差别，为训练提供有效的区分信号。
-推理时，路由器分三层估计目标模型的表现：
-先用文本嵌入与词法、格式特征预测题目所属的任务类别，再取该类别下各模型的平均相对优势与平均费用，最后根据具体题目的语义、格式和词法相似度对偏差做回归修正。</p><p>费用按同样的方式单独估计。最终对每个候选模型m计算：</p><p><a href="a21-2">上一页</a> <a href="a21-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>突发！谷歌给Gemini数学 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>在一组由今年11月arXiv论文改编而来的49道研究级数学题中，Claude Opus 5.6的正确率只有55.1%。
+但翻开答卷一看，愣是一道做错的题都没有。
+49道题，27道答对，剩下22道全部拒答。
+甚至被拒答的第19题，画出来大概是这样：
+平面上密密麻麻排着等间距的点，组成三角形网格。</p><p>给你一堆半径为1、彼此不能重叠的圆盘，问在哪些间距下，没法用这些圆盘把所有点都盖住？
+就这么一道纯几何题，也触发了Claude的安全机制。
+难怪X博主Lumina看完谷歌的新公告后，当场开始祈祷了：
+求求了，千万别走到Anthropic那一步。</p><p>现在用它做点正常的公开研究都不行！
+为什么硅谷大厂扎堆在12月给AI的数学能力上锁？一切还得从本月初那份联合预警说起。
+12月2日，多家网络安全相关机构联合发声，透露部分AI公司近期已提交了一批涉及现行密码安全的研究发现。</p><p>同一天，谷歌、苹果、微软、OpenAI、Anthropic等9家科技巨头罕见联手，表态支持加速向后量子密码（PQC）迁移。
+所谓后量子密码，原本是为了防范未来量子计算机强大的计算能力，提前给互联网准备的一套新密码体系。</p><p>谁能想到，量子计算机还没大规模派上用场，AI先来催进度了。
+短短三天后，两位当事人主动站了出来。</p><p><a href="a21-2">上一页</a> <a href="a21-4">下一页</a></p></body></html>

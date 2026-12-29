@@ -1,9 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>突发！谷歌给Gemini数学 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>但万一哪天，AI捣鼓出某种超高效算法，把「难得要命」的问题变好解了，建立在它上面的加密大厦也就危险了。
-所以，谷歌把这类可能动摇密码学底层假设的研究也纳入了限制范围。
-甚至连理论计算机科学里，研究不同计算复杂性类别之间差距的工作，只要可能影响密码学安全，同样在拦截之列。</p><p>当然，谷歌也特意给广大科研工作者吃了颗定心丸。
-常规的数理科研、生成与检查数学证明（比如自家用AlphaProof Code形式化验证Signal协议），以及教科书里的密码学与密码分析算法教学、后量子密码（PQC）迁移，全都照旧支持。</p><p>谷歌预计，只有极少数请求会受到新规影响。
-不过在公告末尾，谷歌还是承认了，自家AI偶尔也可能误伤正常的研究需求。
-至于误伤起来能有多离谱，隔壁Anthropic已经有了前车之鉴。
-就在几天前，Anthropic发布Claude Opus 5.6，同样收紧了对密码学相关数学研究的限制。</p><p>密码学、数论、计算复杂性理论、量子算法领域的大部分研究，甚至连代数几何和组合数学的部分研究，都会触发安全机制。
-一旦触发，用户刚用上的5.6，就可能自动降级回5.5。
-按Anthropic官方公布的数据，受影响的会话占比还不到0.1%。</p><p>结果第二天，专门评测大模型数学能力的MathArena，就跑出了一份相当讽刺的成绩单：</p><p><a href="a25">上一页</a> <a href="a25-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>MiniMax公开AI管家B 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>MiniMax Bunny是MiniMax在今年12月6日OpenDay上发布的一款内置于MiniMax Code的AI工作管家。
+为了把多个项目统一收进同一条长期主对话里，它直接拿掉了「新建对话」按钮。
+根据产品文档，Bunny可以自行判断需求归到哪个项目、下一步派给谁、以及这次交付算不算完成工作。</p><p>当操作涉及代码合并、对外发送消息、部署等高风险操作，则默认停下来等用户授权。
+这么一来，多Agent协作中很大一部分决策摩擦，就留在了Harness（Agent运行框架）里。
+△MiniMax Bunny全局架构，图源ShiJie Xie
+从ShiJie分享的架构图来看，Bunny采用了一套事件驱动（Event-driven）架构。</p><p>用户消息、定时任务和外部通知统一写入Inbox（收件箱），系统对事件进行排序、合并，再由调度器唤醒对应的会话。
+调度遵循一个基本原则，同一会话内串行，不同会话间并行。
+其中，主对话和任务会话虽然共用MiniMax Code的Agent引擎，但能调用的工具有所不同。</p><p>据MiniMax统计，在多任务委派场景下，两者的Token消耗占比约为1∶9。
+而到了关键的「Agent管Agent环节」，任务会话执行完毕后，结果会先回到左侧的Inbox，再次唤醒主对话进行验收。
+具体来说，Bunny将验收分成了两步。</p><p><a href="a25">上一页</a> <a href="a25-3">下一页</a></p></body></html>

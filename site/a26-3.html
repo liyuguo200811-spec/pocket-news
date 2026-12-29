@@ -1,10 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>MiniMax公开AI管家B 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>第一步，由本地代码检查目标文件是否存在、结构是否完整、有没有未完成的占位符等，这一步无需消耗Token。
-第二步，由协调模型对照用户的原始需求，检查实际交付物。复杂任务还可以交给独立的只读Agent复核。
-没达标，就静默打回原任务返工，改完再回Inbox复验。</p><p>所有面向用户的消息则统一经过Outbox（发件箱），根据重要程度分级处理。
-普通进展只保留在桌面对话中，只有确实需要人拍板、授权，或者成果已经通过验收时，才会主动推送。
-等队列清空、没有新事件时，协调模型就会直接休眠（0 Token）。</p><p>值得一提的是，ShiJie也特别澄清了一个关于Always-On（常驻在线）的常见误解。
-真正需要持续在线的是上下文窗口之外的事件队列和持久状态账本，大模型本身无需24小时不停推理。
-除了架构以外，在文章中，ShiJie还分享了几个Bunny在实际迭代过程中的细节。</p><p>首先，为了避免任务在多轮转述中丢失关键信息，Bunny直接在代码层面限制了派单层级。
-主对话可以派发任务，但任务会话不能再往下派。
-而且，执行Agent收到的第一条消息中，用户的原话、约束条件和事项简报，都由代码直接拼入，避免协调模型在概括需求时漏掉关键要求。</p><p>其次，Agent之间的「对抗生成」也需要避免矫枉过正。
-团队曾尝试在复核提示词里写死「必须挑出一处错误」，结果一次批量测试中，8道原本做对的题，硬生生被改坏了7道。</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>当 AI 成为密码学「破壁人 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>11 月底，关于 AI 攻破 RSA-2048 的传闻不胫而走。随后，Anthropic 公布的研究表明，其成果涉及格密码学中的理论问题，并没有破解 RSA-2048。
+密码学事件评审组织 CIRG 随后指出，尽管这项研究提出了一种理论上效率更高的量子攻击路径，要真正威胁现行后量子密码标准，仍然需要堪称「银河级」的量子计算资源。</p><p>12 月 5 日，Anthropic 和 OpenAI 在联合声明中还披露了测试未公开模型时发现的部分现有密码技术的弱点。这些发现与格密码研究无关，也不影响 NIST 的后量子密码标准。两家公司明确表示，它们并未给公众带来迫在眉睫的威胁。</p><p>这些进展值得关注的地方，在于即便量子计算机的发展速度不变，数学研究本身的加速，也可能改变未来密码攻击所需的计算资源。
+要理解这轮密码技术迁移，首先需要区分两类密码技术所承担的职责。
+以 AES 为代表的对称密码，好比双方约好用同一把钥匙锁上和打开盒子。</p><p>只要秘密钥匙没有泄露，就能用它高效加密大批数据。即使考虑量子搜索算法带来的理论加速，AES-256 仍然具有相当充分的安全余量。
+以 RSA、ECC 为代表的公钥密码技术，则有一对用途不同的钥匙。想象一下，你家楼下有一个专属快递柜，任何人都可以从公开的投递口给你寄东西，但包裹一旦投进去，只有掌握取货码的你才能打开柜门。</p><p>加密用的公钥就像这个投递口，解密用的私钥就像取货码。</p><p><a href="a26-2">上一页</a> <a href="a26-4">下一页</a></p></body></html>

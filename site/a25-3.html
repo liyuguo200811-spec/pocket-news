@@ -1,12 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>突发！谷歌给Gemini数学 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>在一组由今年11月arXiv论文改编而来的49道研究级数学题中，Claude Opus 5.6的正确率只有55.1%。
-但翻开答卷一看，愣是一道做错的题都没有。
-49道题，27道答对，剩下22道全部拒答。
-甚至被拒答的第19题，画出来大概是这样：
-平面上密密麻麻排着等间距的点，组成三角形网格。</p><p>给你一堆半径为1、彼此不能重叠的圆盘，问在哪些间距下，没法用这些圆盘把所有点都盖住？
-就这么一道纯几何题，也触发了Claude的安全机制。
-难怪X博主Lumina看完谷歌的新公告后，当场开始祈祷了：
-求求了，千万别走到Anthropic那一步。</p><p>现在用它做点正常的公开研究都不行！
-为什么硅谷大厂扎堆在12月给AI的数学能力上锁？一切还得从本月初那份联合预警说起。
-12月2日，多家网络安全相关机构联合发声，透露部分AI公司近期已提交了一批涉及现行密码安全的研究发现。</p><p>同一天，谷歌、苹果、微软、OpenAI、Anthropic等9家科技巨头罕见联手，表态支持加速向后量子密码（PQC）迁移。
-所谓后量子密码，原本是为了防范未来量子计算机强大的计算能力，提前给互联网准备的一套新密码体系。</p><p>谁能想到，量子计算机还没大规模派上用场，AI先来催进度了。
-短短三天后，两位当事人主动站了出来。</p><p><a href="a25-2">上一页</a> <a href="a25-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>MiniMax公开AI管家B 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>第一步，由本地代码检查目标文件是否存在、结构是否完整、有没有未完成的占位符等，这一步无需消耗Token。
+第二步，由协调模型对照用户的原始需求，检查实际交付物。复杂任务还可以交给独立的只读Agent复核。
+没达标，就静默打回原任务返工，改完再回Inbox复验。</p><p>所有面向用户的消息则统一经过Outbox（发件箱），根据重要程度分级处理。
+普通进展只保留在桌面对话中，只有确实需要人拍板、授权，或者成果已经通过验收时，才会主动推送。
+等队列清空、没有新事件时，协调模型就会直接休眠（0 Token）。</p><p>值得一提的是，ShiJie也特别澄清了一个关于Always-On（常驻在线）的常见误解。
+真正需要持续在线的是上下文窗口之外的事件队列和持久状态账本，大模型本身无需24小时不停推理。
+除了架构以外，在文章中，ShiJie还分享了几个Bunny在实际迭代过程中的细节。</p><p>首先，为了避免任务在多轮转述中丢失关键信息，Bunny直接在代码层面限制了派单层级。
+主对话可以派发任务，但任务会话不能再往下派。
+而且，执行Agent收到的第一条消息中，用户的原话、约束条件和事项简报，都由代码直接拼入，避免协调模型在概括需求时漏掉关键要求。</p><p>其次，Agent之间的「对抗生成」也需要避免矫枉过正。
+团队曾尝试在复核提示词里写死「必须挑出一处错误」，结果一次批量测试中，8道原本做对的题，硬生生被改坏了7道。</p><p><a href="a25-2">上一页</a> <a href="a25-4">下一页</a></p></body></html>

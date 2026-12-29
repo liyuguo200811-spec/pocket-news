@@ -1,10 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>MiniMax公开AI管家B 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>MiniMax Bunny是MiniMax在今年12月6日OpenDay上发布的一款内置于MiniMax Code的AI工作管家。
-为了把多个项目统一收进同一条长期主对话里，它直接拿掉了「新建对话」按钮。
-根据产品文档，Bunny可以自行判断需求归到哪个项目、下一步派给谁、以及这次交付算不算完成工作。</p><p>当操作涉及代码合并、对外发送消息、部署等高风险操作，则默认停下来等用户授权。
-这么一来，多Agent协作中很大一部分决策摩擦，就留在了Harness（Agent运行框架）里。
-△MiniMax Bunny全局架构，图源ShiJie Xie
-从ShiJie分享的架构图来看，Bunny采用了一套事件驱动（Event-driven）架构。</p><p>用户消息、定时任务和外部通知统一写入Inbox（收件箱），系统对事件进行排序、合并，再由调度器唤醒对应的会话。
-调度遵循一个基本原则，同一会话内串行，不同会话间并行。
-其中，主对话和任务会话虽然共用MiniMax Code的Agent引擎，但能调用的工具有所不同。</p><p>据MiniMax统计，在多任务委派场景下，两者的Token消耗占比约为1∶9。
-而到了关键的「Agent管Agent环节」，任务会话执行完毕后，结果会先回到左侧的Inbox，再次唤醒主对话进行验收。
-具体来说，Bunny将验收分成了两步。</p><p><a href="a26">上一页</a> <a href="a26-3">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>当 AI 成为密码学「破壁人 2</title></head><body><p><a href="/">返回</a></p><p>2/4</p><p>这就把问题提前到了芯片设计阶段：今天已经足够安全的手机，厂商为什么还要提前考虑十年后的安全？
+2015 年，量子密码学家 Michele Mosca 提出了一条后来被广泛引用的风险判断准则。
+假设一份数据的保密期限为 X，完成密码体系迁移所需的时间为 Y，距离具备实际密码破解能力的量子计算机出现的时间为 Z。</p><p>当 X + Y &gt; Z，系统便已经进入了需要采取行动的风险窗口。
+这个被称为「莫斯卡不等式」的模型，将密码学的数学问题转化为了一个工程管理问题——
+譬如一份医疗档案需要保密 10 年，升级整套加密系统需要 3 年，而能够破解旧算法的量子计算机假设会在 12 年后出现。</p><p>即使今天开始升级，最后一批仍用旧算法保护的档案，也可能在保密期结束前被解密。因此，准备工作不能等到量子计算机真正出现才开始。
+过去，这一不等式的结果主要取决于量子计算（变量 Z）的发展。
+1994 年，彼得·肖尔提出的量子算法证明，在足够强大的容错量子计算机上，大整数分解和离散对数问题可以在多项式时间内求解。</p><p>这意味着，现代公钥密码体系中广泛使用的 RSA 和椭圆曲线密码（ECC），都面临着一种潜在的威胁。
+但如今，AI 为密码分析引入了一个新的变量。</p><p><a href="a26">上一页</a> <a href="a26-3">下一页</a></p></body></html>
