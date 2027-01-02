@@ -1,6 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>一家一直盈利的AI Infr 3</title></head><body><p><a href="/">返回</a></p><p>3/4</p><p>这一次，是石科技干脆在无NVLink互联的纯PCIe集群上，直接灌入真实编程Agent的长上下文流量，让Meta-Infer跟业内顶流框架SGLang（v1.0.1）硬碰硬过了一招。两边在并行切分与部署策略上尽量做足对齐。</p><p>而且，两边都得硬扛六道商用服务质量指标的「大考」：
-例如首字延迟（TTFT）中位数（P50）必须在4秒内，99%的请求（P99）必须在30秒内给出响应，字间延迟（TPOT）P99还得压在40毫秒以内。
-这里有个细节值得细品：
-以Step-5为例，原生SGLang在测试设定的各档并发水位下，都没能同时通关全部六项硬性指标。</p><p>因此图中标注的近10倍差距，实际上是拿SGLang未达标状态下的吞吐作为基准算出来的，严谨来说并不能看作「同等SLA下性能飙升10倍」。
-但对算力技术服务商而言，更实在的现实意义在于：换上这套引擎，手头那些原本连商用及格线都爬不上去的机器，终于能接得住商用大单了。</p><p>接着再把并发焊死，单看时延表现。
-两张图拼在一起看很耐人寻味：DeepSeek-V4.1-Flash在吞吐猛增、逐字生成变快的同时，P99首字延迟反而微微翘头。这也给工程落地提了个醒：实时多轮问答和高吞吐长文本生成，在落地调参时必须有所取舍。</p><p>那么，Meta-Infer到底是从哪里榨出这部分性能的？</p><p><a href="a21-2">上一页</a> <a href="a21-4">下一页</a></p></body></html>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>把AI训疯的研究，顶会ICL 3</title></head><body><p><a href="/">返回</a></p><p>3/3</p><p>研究人员预先设定目标行为，通过四种自动化搜索方法构建候选训练数据，并在Qwen3-1.7B上进行微调和初步评估。随后引入未参与前期搜索的独立评估模型，对数据集的诱发性、自然性和意外性进行复评，以减少搜索过程中的评分偏差。</p><p>最终，团队从9119个候选数据集中筛选出了6575个能够诱发目标行为的数据集，覆盖8种行为。
+这些数据集过于「意外」，甚至其中有约20%的数据集，让三个负责预测目标行为的AI审查模型全部猜错。
+随后，研究团队又邀请了25名机器学习研究人员，阅读64个数据集中的样本，判断微调后模型可能出现的行为。</p><p>离谱的是，人类专家的预测准确率仅为63%，比随机猜测高了13个百分点，反而是GPT-5.6 Sol以86%的准确率遥遥领先。
+此外，这些训练数据的副作用还会跨模型传递。
+研究人员将找到的数据集进一步用于微调Qwen和Llama系列的另外5款模型，发现72%的数据集能够在全部5款模型上诱发相应的目标行为。</p><p>这说明部分意外副作用并非Qwen3-1.7B独有的问题，甚至可能是训练数据本身具有的某种可迁移属性。
+不过，越难被预测出来的副作用，跨模型迁移的成功率反而越低。
+DSSE不仅阴暗地隐藏在路人之中，副作用还会像线面一样繁殖。</p><p>在后续扩展实验中，对于重新微调后仍能成功诱发目标行为的数据集，其中96%还会额外诱发至少一种其他行为。
+平均下来，一组数据还会附赠4种副作用。</p><p><a href="a21-2">上一页</a> <a href="a20">上一篇</a> <a href="a22">下一篇</a></p></body></html>
